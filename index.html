@@ -1,0 +1,1277 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Guido Demedici – Geotechnik &amp; Angewandte Geowissenschaften</title>
+  <meta name="description" content="Über 35 Jahre Erfahrung in Geotechnik, Hydrologie (FEFLOW, BASEMENT, HEC-RAS), Geothermie, Bergbau- & Explorationsgeologie, FEM-Modellierung und Umweltgenehmigungen.">
+  <style>
+    :root {
+      --navy: #12212e;
+      --slate: #243b4d;
+      --accent: #b36228;
+      --accent-hover: #944e1d;
+      --bg: #f6f7f8;
+      --surface: #ffffff;
+      --text: #1c2731;
+      --muted: #546472;
+      --border: #dfe5ea;
+      --radius: 8px;
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: var(--slate);
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header & Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 72px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--text);
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      align-items: center;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: none;
+      border-radius: 4px;
+      padding: 5px 9px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      color: var(--navy);
+      background: rgba(18, 33, 46, 0.05);
+    }
+
+    .lang-btn.active {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .flag-svg {
+      width: 18px;
+      height: 12px;
+      border-radius: 2px;
+      flex-shrink: 0;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background-color: var(--navy);
+      background-image:
+        linear-gradient(110deg, rgba(14, 28, 40, 0.86) 0%, rgba(18, 33, 46, 0.72) 55%, rgba(18, 33, 46, 0.56) 100%),
+        url("images/hero.jpg");
+      background-size: cover;
+      background-position: center;
+      color: #ffffff;
+      padding: 112px 0 104px;
+    }
+
+    .hero-inner {
+      max-width: 780px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #f3d2b6;
+      background: rgba(179, 98, 40, 0.22);
+      border: 1px solid rgba(243, 210, 182, 0.35);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.4vw, 3.25rem);
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: clamp(1.05rem, 1.8vw, 1.24rem);
+      color: #e4ebf0;
+      line-height: 1.6;
+      margin-bottom: 34px;
+      max-width: 680px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.98rem;
+      font-weight: 600;
+      padding: 14px 26px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      font-size: 0.95rem;
+      font-weight: 500;
+      padding: 13px 22px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      transition: background 0.15s ease;
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    /* Sections */
+    section {
+      padding: 84px 0;
+    }
+
+    .section-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -0.015em;
+      margin-bottom: 18px;
+      line-height: 1.25;
+    }
+
+    /* Profile Section */
+    .profile-section {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 52px;
+      align-items: center;
+    }
+
+    .portrait-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(18, 33, 46, 0.07);
+    }
+
+    .portrait-card img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .portrait-caption {
+      padding: 16px 18px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .portrait-caption strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--navy);
+    }
+
+    .portrait-caption span {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .profile-text {
+      font-size: 1.07rem;
+      color: var(--text);
+      margin-bottom: 28px;
+    }
+
+    .credentials-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .cred-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+    }
+
+    .cred-num {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .cred-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    /* Services Section */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 34px;
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 26px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .service-card:hover {
+      border-color: #b7c4cf;
+      box-shadow: 0 8px 24px rgba(18, 33, 46, 0.06);
+    }
+
+    .service-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      background: rgba(18, 33, 46, 0.06);
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .service-card h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .service-card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* Technical Visuals Showcase */
+    .visuals-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .visual-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .visual-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      background-color: var(--navy);
+    }
+
+    .visual-card figcaption {
+      padding: 14px 18px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    /* Contact Section */
+    .contact-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-lead {
+      font-size: 1.05rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .contact-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+
+    .contact-card h3 {
+      font-size: 1.2rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .contact-reg {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      line-height: 1.55;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .contact-list li {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 10px;
+    }
+
+    .contact-label {
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .contact-value a {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .contact-value a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: #c7d2dc;
+      padding: 32px 0;
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-link-btn {
+      background: none;
+      border: none;
+      color: #e4ebf0;
+      font-size: 0.88rem;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-link-btn:hover {
+      color: #ffffff;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 22, 31, 0.65);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: var(--surface);
+      color: var(--text);
+      width: 100%;
+      max-width: 720px;
+      max-height: 85vh;
+      overflow-y: auto;
+      border-radius: var(--radius);
+      padding: 32px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--navy);
+      font-size: 1.25rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      background: var(--border);
+    }
+
+    .modal-dialog h2 {
+      font-size: 1.45rem;
+      color: var(--navy);
+      margin-bottom: 18px;
+      padding-right: 40px;
+    }
+
+    .modal-body h3 {
+      font-size: 1rem;
+      color: var(--navy);
+      margin: 18px 0 6px;
+    }
+
+    .modal-body p {
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .modal-body a {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .profile-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .portrait-card {
+        max-width: 320px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 76px 0 72px;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      .nav-right {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .nav-links {
+        gap: 16px;
+      }
+
+      .credentials-strip,
+      .services-grid,
+      .visuals-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-list li {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container nav-bar">
+      <a href="#" class="brand">
+        <span class="brand-name">Dr. Guido Demedici</span>
+        <span class="brand-sub" data-i18n="brandSub">Geotechnik &amp; Geowissenschaften</span>
+      </a>
+
+      <div class="nav-right">
+        <nav aria-label="Main Navigation">
+          <ul class="nav-links">
+            <li><a href="#profile" data-i18n="navProfile">Profil</a></li>
+            <li><a href="#services" data-i18n="navServices">Leistungen</a></li>
+            <li><a href="#contact" data-i18n="navContact">Kontakt</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switcher" role="group" aria-label="Language Selector">
+          <!-- Österreich (DE) -->
+          <button type="button" class="lang-btn active" data-lang="de" aria-label="Deutsch (Österreich)">
+            <svg class="flag-svg" viewBox="0 0 3 2" aria-hidden="true">
+              <rect width="3" height="2" fill="#ED2939"/>
+              <rect width="3" height="0.6667" y="0.6667" fill="#FFFFFF"/>
+            </svg>
+            DE
+          </button>
+
+          <!-- Italien (IT) -->
+          <button type="button" class="lang-btn" data-lang="it" aria-label="Italiano (Italia)">
+            <svg class="flag-svg" viewBox="0 0 3 2" aria-hidden="true">
+              <rect width="1" height="2" x="0" fill="#009246"/>
+              <rect width="1" height="2" x="1" fill="#FFFFFF"/>
+              <rect width="1" height="2" x="2" fill="#CE2B37"/>
+            </svg>
+            IT
+          </button>
+
+          <!-- Großbritannien (EN) -->
+          <button type="button" class="lang-btn" data-lang="en" aria-label="English (United Kingdom)">
+            <svg class="flag-svg" viewBox="0 0 60 30" aria-hidden="true">
+              <clipPath id="uk-clip"><rect width="60" height="30"/></clipPath>
+              <g clip-path="url(#uk-clip)">
+                <path d="M0,0 v30 h60 v-30 z" fill="#012169"/>
+                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+                <path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="4"/>
+                <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>
+                <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>
+              </g>
+            </svg>
+            EN
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <div class="hero-badge" data-i18n="heroBadge">35+ Jahre Berufserfahrung</div>
+          <h1 data-i18n="heroTitle">Geotechnik &amp; Angewandte Geowissenschaften</h1>
+          <p data-i18n="heroSub">Über 35 Jahre Erfahrung in Geotechnik, Hydrologie, numerischer Modellierung und behördlichen Genehmigungsverfahren.</p>
+          <div class="hero-actions">
+            <a href="mailto:geo@samarium.ca?subject=Projektanfrage%20%E2%80%93%20Geotechnik%20%26%20Geowissenschaften" class="btn-primary mailto-cta">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-10 5L2 7"/>
+              </svg>
+              <span data-i18n="heroCta">Projekt anfragen</span>
+            </a>
+            <a href="#services" class="btn-outline-light" data-i18n="heroSecondary">Leistungen ansehen</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile / Experience Section -->
+    <section id="profile" class="profile-section">
+      <div class="container">
+        <div class="profile-grid">
+          <figure class="portrait-card">
+            <img src="images/portrait.jpg" alt="Dr. Guido Demedici – Geologe">
+            <figcaption class="portrait-caption">
+              <strong>Dr. Guido Demedici</strong>
+              <span data-i18n="portraitRole">Geologe · Engineers Europe</span>
+            </figcaption>
+          </figure>
+
+          <div>
+            <div class="section-eyebrow" data-i18n="profileEyebrow">Profil &amp; Erfahrung</div>
+            <h2 class="section-title" data-i18n="profileTitle">35 Jahre fachliche Präzision</h2>
+            <p class="profile-text" data-i18n="profileText">
+              Anspruchsvolle Untergrund- und Umweltprojekte verlangen mehr als Standardlösungen – sie erfordern fundiertes geologisches Verständnis in Verbindung mit moderner numerischer Analyse. Mit 35 Jahren Berufserfahrung in den Bereichen Geotechnik, Hydrologie, Rohstoffgeologie und Behördenverfahren erstelle ich unabhängige Gutachten, präzise Berechnungsmodelle und einreichfähige Projektunterlagen.
+            </p>
+
+            <div class="credentials-strip">
+              <div class="cred-box">
+                <div class="cred-num">35+</div>
+                <div class="cred-label" data-i18n="credYears">Jahre internationale Fachpraxis</div>
+              </div>
+              <div class="cred-box">
+                <div class="cred-num">n. 369</div>
+                <div class="cred-label" data-i18n="credAlbo">Albo dei Geologi Trentino-Alto Adige (Sez. A)</div>
+              </div>
+              <div class="cred-box">
+                <div class="cred-num">00037414</div>
+                <div class="cred-label" data-i18n="credEngEur">Mitglied bei Engineers Europe</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+      <div class="container">
+        <div class="section-eyebrow" data-i18n="servicesEyebrow">Fachbereiche</div>
+        <h2 class="section-title" data-i18n="servicesTitle">Leistungen</h2>
+
+        <div class="services-grid">
+          <!-- 1. Geotechnik -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 18h20"/>
+                <path d="M3 13l5-4 5 3 8-6"/>
+                <path d="M3 18v-5"/>
+                <path d="M21 18V6"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s1Title">Geotechnik</h3>
+            <p data-i18n="s1Desc">Baugrunderkundung, Untergrundcharakterisierung, Böschungs- und Standsicherheitsnachweise, Gründungsberatung sowie Erstellung geotechnischer Gutachten.</p>
+          </article>
+
+          <!-- 2. Hydrologie & Hydrogeologie -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s2Title">Hydrologie &amp; Hydrogeologie</h3>
+            <p data-i18n="s2Desc">Grundwasseruntersuchungen, Oberflächengewässer-Hydraulik sowie hochauflösende 2D- und 3D-Modellierungen mit FEFLOW, BASEMENT und HEC-RAS.</p>
+          </article>
+
+          <!-- 3. Geothermie -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s3Title">Geothermie</h3>
+            <p data-i18n="s3Desc">Thermische Untergrundbewertung, Auslegung und Bewertung von Erdwärmesystemen, Machbarkeitsstudien sowie Modellierung thermischer Fahnen.</p>
+          </article>
+
+          <!-- 4. Bergbau & Exploration -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                <polyline points="2 17 12 22 22 17"/>
+                <polyline points="2 12 12 17 22 12"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s4Title">Bergbau- &amp; Explorationsgeologie</h3>
+            <p data-i18n="s4Desc">Geologische Kartierung, Kernaufnahme, Lagerstättenbewertung, Planung von Explorationsprogrammen und normgerechte technische Berichterstattung.</p>
+          </article>
+
+          <!-- 5. FEM-Modellierung -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="1"/>
+                <line x1="3" y1="12" x2="21" y2="12"/>
+                <line x1="12" y1="3" x2="12" y2="21"/>
+                <line x1="3" y1="3" x2="21" y2="21"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s5Title">FEM-Modellierung</h3>
+            <p data-i18n="s5Desc">Numerische Finite-Elemente-Simulationen (FEM) für Boden-Bauwerk-Interaktionen, Baugruben, Sickerströmungen und gekoppelte hydro-mechanische Fragestellungen.</p>
+          </article>
+
+          <!-- 6. Umweltgenehmigungen -->
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <path d="m9 15 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 data-i18n="s6Title">Umweltgenehmigungen</h3>
+            <p data-i18n="s6Desc">Ausarbeitung fachlicher Grundlagen, hydrogeologischer und umweltfachlicher Einreichunterlagen sowie fachliche Begleitung in Genehmigungs- und Behördenverfahren.</p>
+          </article>
+        </div>
+
+        <!-- Technical Visuals -->
+        <div class="visuals-grid">
+          <figure class="visual-card">
+            <img src="images/fem-model.jpg" alt="3D-FEM-Modellierung von Grundwasserströmung und Geothermie">
+            <figcaption data-i18n="vis1Caption">Numerische 2D/3D-Modellierung: Hydrogeologie, Geothermie &amp; gekoppelte FEM-Analysen (FEFLOW, BASEMENT, HEC-RAS)</figcaption>
+          </figure>
+
+          <figure class="visual-card">
+            <img src="images/drill-core.jpg" alt="Mineralisierte Gesteinsbohrkerne aus der geologischen Exploration">
+            <figcaption data-i18n="vis2Caption">Feldgeologie &amp; Rohstoffexploration: Kernaufnahme, Untergrundcharakterisierung und Lagerstättenbewertung</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <div class="section-eyebrow" data-i18n="contactEyebrow">Direkter Kontakt</div>
+            <h2 class="section-title" data-i18n="contactTitle">Kontakt</h2>
+            <p class="contact-lead" data-i18n="contactText">
+              Sie planen ein Projekt oder benötigen eine unabhängige fachliche Prüfung? Kontaktieren Sie mich gerne direkt für ein unverbindliches Erstgespräch.
+            </p>
+            <a href="mailto:geo@samarium.ca?subject=Projektanfrage%20%E2%80%93%20Geotechnik%20%26%20Geowissenschaften" class="btn-primary mailto-cta">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-10 5L2 7"/>
+              </svg>
+              <span data-i18n="contactBtn">E-Mail schreiben</span>
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <h3>Dr. Guido Demedici</h3>
+            <p class="contact-reg">
+              Geologo – Iscritto all’Albo dei Geologi del Trentino-Alto Adige Sezione A – n. 369<br>
+              Membro di Engineers Europe n. 00037414
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label" data-i18n="lblAddress">Adresse</span>
+                <span class="contact-value">Piazza Fiera 1<br>39100 Bolzano (BZ), Italia</span>
+              </li>
+
+              <!-- ============================================================
+                   PLATZHALTER TELEFONNUMMER:
+                   Sobald die Telefonnummer vorliegt, die Kommentarzeichen
+                   oben und unten entfernen und Ihre Nummer eintragen.
+              ============================================================ -->
+              <!--
+              <li>
+                <span class="contact-label" data-i18n="lblPhone">Telefon</span>
+                <span class="contact-value"><a href="tel:+390000000000">+39 000 000 0000</a></span>
+              </li>
+              -->
+
+              <li>
+                <span class="contact-label">E-Mail</span>
+                <span class="contact-value"><a href="mailto:geo@samarium.ca" class="mailto-direct">geo@samarium.ca</a></span>
+              </li>
+
+              <li>
+                <span class="contact-label">PEC</span>
+                <span class="contact-value"><a href="mailto:dr.demedici@pec.it">dr.demedici@pec.it</a></span>
+              </li>
+
+              <!-- ============================================================
+                   PLATZHALTER PARTITA IVA (P.IVA):
+                   Sobald die Partita IVA vorliegt, die Kommentarzeichen
+                   oben und unten entfernen und die Nummer eintragen.
+              ============================================================ -->
+              <!--
+              <li>
+                <span class="contact-label">P.IVA</span>
+                <span class="contact-value">IT 00000000000</span>
+              </li>
+              -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        &copy; <span id="year">2026</span> Dr. Guido Demedici &middot; Bolzano (BZ)
+        <!-- PLATZHALTER P.IVA IM FOOTER (für Italien empfohlen):
+        &middot; P.IVA IT 00000000000
+        -->
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="open-imprint" data-i18n="footerImprint">Impressum</button>
+        <button type="button" class="footer-link-btn" id="open-privacy" data-i18n="footerPrivacy">Datenschutz</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal: Impressum / Legal Notice -->
+  <div class="modal-backdrop" id="modal-imprint" role="dialog" aria-modal="true" aria-labelledby="imprint-heading">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      <h2 id="imprint-heading" data-i18n="imprintTitle">Impressum</h2>
+      <div class="modal-body" id="imprint-content"></div>
+    </div>
+  </div>
+
+  <!-- Modal: Datenschutz / Privacy Policy -->
+  <div class="modal-backdrop" id="modal-privacy" role="dialog" aria-modal="true" aria-labelledby="privacy-heading">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      <h2 id="privacy-heading" data-i18n="privacyTitle">Datenschutzerklärung</h2>
+      <div class="modal-body" id="privacy-content"></div>
+    </div>
+  </div>
+
+  <script>
+    const EMAIL_ADDRESS = "geo@samarium.ca";
+
+    // =========================================================================
+    // PLATZHALTER FÜR IMPRESSUM & DATENSCHUTZ:
+    // Sobald Telefonnummer und Partita IVA vorliegen, einfach zwischen die
+    // Anführungszeichen eintragen (z. B. "+39 0471 ..." / "IT 12345678901").
+    // Solange sie leer ("") sind, werden sie automatisch ausgeblendet.
+    // =========================================================================
+    const PHONE_NUMBER = "";
+    const PARTITA_IVA = "";
+
+    const translations = {
+      de: {
+        pageTitle: "Dr. Guido Demedici – Geotechnik & Angewandte Geowissenschaften",
+        brandSub: "Geotechnik & Geowissenschaften",
+        navProfile: "Profil",
+        navServices: "Leistungen",
+        navContact: "Kontakt",
+        heroBadge: "35+ Jahre Berufserfahrung",
+        heroTitle: "Geotechnik & Angewandte Geowissenschaften",
+        heroSub: "Über 35 Jahre Erfahrung in Geotechnik, Hydrologie, numerischer Modellierung und behördlichen Genehmigungsverfahren.",
+        heroCta: "Projekt anfragen",
+        heroSecondary: "Leistungen ansehen",
+        mailSubject: "Projektanfrage – Geotechnik & Geowissenschaften",
+        portraitRole: "Geologe · Engineers Europe",
+        profileEyebrow: "Profil & Erfahrung",
+        profileTitle: "35 Jahre fachliche Präzision",
+        profileText: "Anspruchsvolle Untergrund- und Umweltprojekte verlangen mehr als Standardlösungen – sie erfordern fundiertes geologisches Verständnis in Verbindung mit moderner numerischer Analyse. Mit 35 Jahren Berufserfahrung in den Bereichen Geotechnik, Hydrologie, Rohstoffgeologie und Behördenverfahren erstelle ich unabhängige Gutachten, präzise Berechnungsmodelle und einreichfähige Projektunterlagen.",
+        credYears: "Jahre internationale Fachpraxis",
+        credAlbo: "Albo dei Geologi Trentino-Alto Adige (Sez. A)",
+        credEngEur: "Mitglied bei Engineers Europe",
+        servicesEyebrow: "Fachbereiche",
+        servicesTitle: "Leistungen",
+        s1Title: "Geotechnik",
+        s1Desc: "Baugrunderkundung, Untergrundcharakterisierung, Böschungs- und Standsicherheitsnachweise, Gründungsberatung sowie Erstellung geotechnischer Gutachten.",
+        s2Title: "Hydrologie & Hydrogeologie",
+        s2Desc: "Grundwasseruntersuchungen, Oberflächengewässer-Hydraulik sowie hochauflösende 2D- und 3D-Modellierungen mit FEFLOW, BASEMENT und HEC-RAS.",
+        s3Title: "Geothermie",
+        s3Desc: "Thermische Untergrundbewertung, Auslegung und Bewertung von Erdwärmesystemen, Machbarkeitsstudien sowie Modellierung thermischer Fahnen.",
+        s4Title: "Bergbau- & Explorationsgeologie",
+        s4Desc: "Geologische Kartierung, Kernaufnahme, Lagerstättenbewertung, Planung von Explorationsprogrammen und normgerechte technische Berichterstattung.",
+        s5Title: "FEM-Modellierung",
+        s5Desc: "Numerische Finite-Elemente-Simulationen (FEM) für Boden-Bauwerk-Interaktionen, Baugruben, Sickerströmungen und gekoppelte hydro-mechanische Fragestellungen.",
+        s6Title: "Umweltgenehmigungen",
+        s6Desc: "Ausarbeitung fachlicher Grundlagen, hydrogeologischer und umweltfachlicher Einreichunterlagen sowie fachliche Begleitung in Genehmigungs- und Behördenverfahren.",
+        vis1Caption: "Numerische 2D/3D-Modellierung: Hydrogeologie, Geothermie & gekoppelte FEM-Analysen (FEFLOW, BASEMENT, HEC-RAS)",
+        vis2Caption: "Feldgeologie & Rohstoffexploration: Kernaufnahme, Untergrundcharakterisierung und Lagerstättenbewertung",
+        contactEyebrow: "Direkter Kontakt",
+        contactTitle: "Kontakt",
+        contactText: "Sie planen ein Projekt oder benötigen eine unabhängige fachliche Prüfung? Kontaktieren Sie mich gerne direkt für ein unverbindliches Erstgespräch.",
+        contactBtn: "E-Mail schreiben",
+        lblAddress: "Adresse",
+        lblPhone: "Telefon",
+        footerImprint: "Impressum",
+        footerPrivacy: "Datenschutz",
+        imprintTitle: "Impressum",
+        privacyTitle: "Datenschutzerklärung (DSGVO)"
+      },
+      it: {
+        pageTitle: "Dr. Guido Demedici – Geotecnica e Geoscienze Applicate",
+        brandSub: "Geotecnica & Geoscienze",
+        navProfile: "Profilo",
+        navServices: "Servizi",
+        navContact: "Contatti",
+        heroBadge: "Oltre 35 anni di esperienza",
+        heroTitle: "Geotecnica e Geoscienze Applicate",
+        heroSub: "Oltre 35 anni di esperienza in geotecnica, idrologia, modellazione numerica e iter autorizzativi ambientali.",
+        heroCta: "Richiedi una consulenza",
+        heroSecondary: "Scopri i servizi",
+        mailSubject: "Richiesta di consulenza – Geotecnica e Geoscienze",
+        portraitRole: "Geologo · Engineers Europe",
+        profileEyebrow: "Profilo ed Esperienza",
+        profileTitle: "35 Anni di Rigore Tecnico",
+        profileText: "I progetti complessi legati al sottosuolo e all'ambiente richiedono ben più di soluzioni standard: esigono una profonda conoscenza geologica unita ai più moderni strumenti di analisi numerica. Forte di 35 anni di esperienza professionale in geotecnica, idrologia, geologia delle risorse minerarie e procedure autorizzative, redigo perizie tecniche indipendenti, modelli di calcolo ad alta precisione e documentazione progettuale pronta per gli enti competenti.",
+        credYears: "Anni di esperienza internazionale",
+        credAlbo: "Albo dei Geologi del Trentino-Alto Adige (Sez. A)",
+        credEngEur: "Membro di Engineers Europe",
+        servicesEyebrow: "Aree di Competenza",
+        servicesTitle: "Servizi",
+        s1Title: "Ingegneria Geotecnica",
+        s1Desc: "Indagini geognostiche, caratterizzazione del sottosuolo, verifiche di stabilità dei pendii, supporto alla progettazione delle fondazioni e relazioni geotecniche specialistiche.",
+        s2Title: "Idrologia e Idrogeologia",
+        s2Desc: "Studi sulle acque sotterranee, idraulica dei corsi d'acqua superficiali e modellazione numerica 2D e 3D ad alta risoluzione con FEFLOW, BASEMENT e HEC-RAS.",
+        s3Title: "Ingegneria Geotermica",
+        s3Desc: "Caratterizzazione termica del sottosuolo, dimensionamento e valutazione di impianti geotermici, studi di fattibilità e modellazione dei plume termici.",
+        s4Title: "Geologia Mineraria ed Esplorativa",
+        s4Desc: "Rilevamento geologico, logging di carote di sondaggio, valutazione di giacimenti, progettazione di campagne esplorative e reportistica tecnica conforme agli standard.",
+        s5Title: "Modellazione FEM",
+        s5Desc: "Simulazioni numeriche agli Elementi Finiti (FEM) per l'interazione terreno-struttura, scavi, moti di filtrazione e analisi idro-meccaniche accoppiate.",
+        s6Title: "Autorizzazioni Ambientali",
+        s6Desc: "Redazione di basi tecniche, elaborati idrogeologici e ambientali per le istanze autorizzative e assistenza specialistica nell'iter presso gli enti competenti.",
+        vis1Caption: "Modellazione numerica 2D/3D: idrogeologia, geotermia e analisi FEM accoppiate (FEFLOW, BASEMENT, HEC-RAS)",
+        vis2Caption: "Geologia di campagna ed esplorazione mineraria: logging di carote, caratterizzazione del sottosuolo e valutazione dei giacimenti",
+        contactEyebrow: "Contatto Diretto",
+        contactTitle: "Contatti",
+        contactText: "Avete in programma un progetto o necessitate di una revisione tecnica indipendente? Contattatemi direttamente per un primo colloquio senza impegno.",
+        contactBtn: "Invia un'email",
+        lblAddress: "Sede",
+        lblPhone: "Telefono",
+        footerImprint: "Note Legali",
+        footerPrivacy: "Privacy",
+        imprintTitle: "Note Legali",
+        privacyTitle: "Informativa sulla Privacy (GDPR)"
+      },
+      en: {
+        pageTitle: "Dr. Guido Demedici – Geotechnical Engineering & Applied Geosciences",
+        brandSub: "Geotechnics & Geosciences",
+        navProfile: "Profile",
+        navServices: "Services",
+        navContact: "Contact",
+        heroBadge: "35+ Years of Experience",
+        heroTitle: "Geotechnical Engineering & Applied Geosciences",
+        heroSub: "Over 35 years of experience in geotechnical engineering, hydrology, numerical modeling, and regulatory permitting.",
+        heroCta: "Request a Consultation",
+        heroSecondary: "View Services",
+        mailSubject: "Project Inquiry – Geotechnical Engineering & Geosciences",
+        portraitRole: "Geologist · Engineers Europe",
+        profileEyebrow: "Profile & Experience",
+        profileTitle: "35 Years of Technical Precision",
+        profileText: "Complex subsurface and environmental projects demand more than standard templates—they require deep geological understanding paired with modern numerical analysis. With 35 years of professional experience across geotechnical engineering, hydrology, resource geology, and regulatory permitting, I deliver independent technical assessments, high-precision numerical models, and permit-ready project documentation.",
+        credYears: "Years of international practice",
+        credAlbo: "Albo dei Geologi Trentino-Alto Adige (Sec. A)",
+        credEngEur: "Member of Engineers Europe",
+        servicesEyebrow: "Core Expertise",
+        servicesTitle: "Services",
+        s1Title: "Geotechnical Engineering",
+        s1Desc: "Site investigations, subsurface characterization, slope stability assessments, foundation design advisory, and technical geotechnical expert reports.",
+        s2Title: "Hydrology & Hydrogeology",
+        s2Desc: "Groundwater investigations, surface water hydraulics, and high-resolution 2D and 3D numerical modeling using FEFLOW, BASEMENT, and HEC-RAS.",
+        s3Title: "Geothermal Engineering",
+        s3Desc: "Subsurface thermal characterization, design and evaluation of geothermal systems, feasibility studies, and thermal plume modeling.",
+        s4Title: "Mining & Exploration Geology",
+        s4Desc: "Geological mapping, drill core logging, mineral deposit evaluation, exploration program design, and standards-compliant technical reporting.",
+        s5Title: "FEM Modelling",
+        s5Desc: "Numerical Finite Element Method (FEM) simulations for soil-structure interaction, excavations, seepage flow, and coupled hydro-mechanical problems.",
+        s6Title: "Environmental Permits",
+        s6Desc: "Preparation of technical baselines, hydrogeological and environmental permit documentation, and specialist support throughout regulatory procedures.",
+        vis1Caption: "2D/3D numerical modeling: hydrogeology, geothermal systems & coupled FEM analysis (FEFLOW, BASEMENT, HEC-RAS)",
+        vis2Caption: "Field geology & mineral exploration: drill core logging, subsurface characterization & deposit evaluation",
+        contactEyebrow: "Direct Contact",
+        contactTitle: "Contact",
+        contactText: "Planning a project or looking for an independent technical review? Get in touch directly for an initial, non-binding discussion.",
+        contactBtn: "Send an Email",
+        lblAddress: "Address",
+        lblPhone: "Phone",
+        footerImprint: "Legal Notice",
+        footerPrivacy: "Privacy Policy",
+        imprintTitle: "Legal Notice",
+        privacyTitle: "Privacy Policy (GDPR)"
+      }
+    };
+
+    function getLegalHtml(lang) {
+      const phoneLine = PHONE_NUMBER ? `<br>Tel: ${PHONE_NUMBER}` : "";
+      const pivaLine = PARTITA_IVA ? `<br>P.IVA: ${PARTITA_IVA}` : "";
+
+      const imprint = {
+        de: `
+          <p><strong>Dr. Guido Demedici</strong><br>
+          Geologo – Iscritto all’Albo dei Geologi del Trentino-Alto Adige Sezione A – n. 369<br>
+          Membro di Engineers Europe n. 00037414</p>
+          <p>Piazza Fiera 1<br>39100 Bolzano (BZ)<br>Italia${phoneLine}${pivaLine}</p>
+          <p>E-Mail: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a><br>
+          PEC: <a href="mailto:dr.demedici@pec.it">dr.demedici@pec.it</a></p>
+        `,
+        it: `
+          <p><strong>Dr. Guido Demedici</strong><br>
+          Geologo – Iscritto all’Albo dei Geologi del Trentino-Alto Adige Sezione A – n. 369<br>
+          Membro di Engineers Europe n. 00037414</p>
+          <p>Piazza Fiera 1<br>39100 Bolzano (BZ)<br>Italia${phoneLine}${pivaLine}</p>
+          <p>E-mail: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a><br>
+          PEC: <a href="mailto:dr.demedici@pec.it">dr.demedici@pec.it</a></p>
+        `,
+        en: `
+          <p><strong>Dr. Guido Demedici</strong><br>
+          Geologist – Registered with the Order of Geologists of Trentino-Alto Adige, Section A – No. 369<br>
+          Member of Engineers Europe No. 00037414</p>
+          <p>Piazza Fiera 1<br>39100 Bolzano (BZ)<br>Italy${phoneLine}${pivaLine}</p>
+          <p>Email: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a><br>
+          PEC: <a href="mailto:dr.demedici@pec.it">dr.demedici@pec.it</a></p>
+        `
+      };
+
+      const privacy = {
+        de: `
+          <h3>1. Verantwortlicher</h3>
+          <p>Dr. Guido Demedici, Piazza Fiera 1, 39100 Bolzano (BZ), Italien. E-Mail: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a> | PEC: dr.demedici@pec.it</p>
+          <h3>2. Hosting (GitHub Pages) &amp; Sicherheit / CDN (Cloudflare)</h3>
+          <p>Diese Website wird als rein statische Website über GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA / GitHub B.V., Niederlande) bereitgestellt und zur Absicherung sowie schnellen Auslieferung über das Content Delivery Network und die Sicherheits-Firewall von Cloudflare (Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA / Cloudflare Germany GmbH) geleitet. Beim Aufruf werden aus technischen und sicherheitsrelevanten Gründen automatisch Verbindungsdaten (insbesondere IP-Adresse, Zeitpunkt des Zugriffs, Browsertyp, Betriebssystem sowie geografische Zuordnung der IP-Adresse zur Zugriffskontrolle) verarbeitet (Art. 6 Abs. 1 lit. f DSGVO). Weitere Informationen finden Sie in den Datenschutzerklärungen von <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a> und <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare</a>.</p>
+          <h3>3. Keine Marketing-Cookies &amp; kein Tracking</h3>
+          <p>Diese Website setzt keine Analyse-, Werbe- oder Tracking-Tools ein und lädt keine externen Schriftarten oder Social-Media-Plugins. Die gewählte Spracheinstellung wird ausschließlich lokal im Browser verarbeitet.</p>
+          <h3>4. Kontaktaufnahme per E-Mail</h3>
+          <p>Wenn Sie per E-Mail Kontakt aufnehmen, werden die von Ihnen übermittelten Daten ausschließlich zur Bearbeitung Ihrer Anfrage sowie für eventuelle Anschlussfragen verarbeitet (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO) und ohne Ihre ausdrückliche Einwilligung nicht an Dritte weitergegeben.</p>
+          <h3>5. Ihre Rechte</h3>
+          <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie ein Beschwerderecht bei der zuständigen Datenschutzaufsichtsbehörde (in Italien: Garante per la protezione dei dati personali).</p>
+        `,
+        it: `
+          <h3>1. Titolare del trattamento</h3>
+          <p>Dr. Guido Demedici, Piazza Fiera 1, 39100 Bolzano (BZ), Italia. E-mail: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a> | PEC: dr.demedici@pec.it</p>
+          <h3>2. Hosting (GitHub Pages) e Sicurezza / CDN (Cloudflare)</h3>
+          <p>Il presente sito è ospitato come sito web statico tramite GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA / GitHub B.V., Paesi Bassi) e distribuito tramite la rete CDN e il firewall di sicurezza di Cloudflare (Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA). Per motivi tecnici e di sicurezza, durante la visita vengono trattati automaticamente dati di connessione (in particolare indirizzo IP, data e ora, tipo di browser, sistema operativo e localizzazione geografica dell'IP per il controllo degli accessi) ai sensi dell'art. 6 par. 1 lett. f GDPR. Maggiori informazioni nelle informative sulla privacy di <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a> e <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare</a>.</p>
+          <h3>3. Nessun cookie di profilazione e nessun tracciamento</h3>
+          <p>Questo sito non utilizza strumenti di analisi, profilazione o tracciamento, né carica font esterni o plugin di social media. La selezione della lingua viene gestita esclusivamente in locale nel browser.</p>
+          <h3>4. Contatto via e-mail</h3>
+          <p>In caso di contatto via e-mail, i dati forniti vengono trattati esclusivamente per gestire la richiesta ed eventuali comunicazioni successive (art. 6 par. 1 lett. b e f GDPR) e non vengono ceduti a terzi senza consenso esplicito.</p>
+          <h3>5. Diritti dell'interessato</h3>
+          <p>Ai sensi degli artt. 15–21 del GDPR, l'interessato ha diritto di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione, nonché il diritto di proporre reclamo al Garante per la protezione dei dati personali.</p>
+        `,
+        en: `
+          <h3>1. Data Controller</h3>
+          <p>Dr. Guido Demedici, Piazza Fiera 1, 39100 Bolzano (BZ), Italy. Email: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a> | PEC: dr.demedici@pec.it</p>
+          <h3>2. Hosting (GitHub Pages) &amp; Security / CDN (Cloudflare)</h3>
+          <p>This website is hosted as a static site via GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA / GitHub B.V., Netherlands) and routed through the content delivery network and security firewall of Cloudflare (Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA). For technical and security reasons, connection data (in particular IP address, date and time of access, browser type, operating system, and IP geolocation for access control) is processed automatically (Art. 6(1)(f) GDPR). Please see the privacy policies of <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a> and <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare</a> for details.</p>
+          <h3>3. No Analytics Cookies &amp; No Tracking</h3>
+          <p>This website does not use analytics, advertising, or tracking tools, third-party fonts, or social media plugins. Language selection is processed locally in your browser only.</p>
+          <h3>4. Contact by Email</h3>
+          <p>If you contact me via email, the information you provide is processed solely to handle your inquiry and any follow-up questions (Art. 6(1)(b) and (f) GDPR) and will not be shared with third parties without your explicit consent.</p>
+          <h3>5. Your Rights</h3>
+          <p>Under Articles 15–21 of the GDPR, you have the right to access, rectify, erase, restrict processing, receive data portability, and object to processing of your personal data, as well as the right to lodge a complaint with the competent data protection supervisory authority.</p>
+        `
+      };
+
+      return { imprint: imprint[lang], privacy: privacy[lang] };
+    }
+
+    function setLanguage(lang) {
+      if (!translations[lang]) lang = "de";
+      const dict = translations[lang];
+
+      document.documentElement.lang = lang;
+      document.title = dict.pageTitle;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      const mailHref = `mailto:${EMAIL_ADDRESS}?subject=${encodeURIComponent(dict.mailSubject)}`;
+      document.querySelectorAll(".mailto-cta").forEach((a) => {
+        a.setAttribute("href", mailHref);
+      });
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+
+      const legal = getLegalHtml(lang);
+      document.getElementById("imprint-content").innerHTML = legal.imprint;
+      document.getElementById("privacy-content").innerHTML = legal.privacy;
+    }
+
+    // Sprachauswahl-Buttons
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setLanguage(btn.getAttribute("data-lang")));
+    });
+
+    // Modals (Impressum & Datenschutz)
+    function openModal(id) {
+      document.getElementById(id).classList.add("open");
+    }
+    function closeAllModals() {
+      document.querySelectorAll(".modal-backdrop.open").forEach((m) => m.classList.remove("open"));
+    }
+
+    document.getElementById("open-imprint").addEventListener("click", () => openModal("modal-imprint"));
+    document.getElementById("open-privacy").addEventListener("click", () => openModal("modal-privacy"));
+
+    document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+      btn.addEventListener("click", closeAllModals);
+    });
+    document.querySelectorAll(".modal-backdrop").forEach((backdrop) => {
+      backdrop.addEventListener("click", (e) => {
+        if (e.target === backdrop) closeAllModals();
+      });
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeAllModals();
+    });
+
+    // Initiale Sprache (per ?lang=it / ?lang=en steuerbar, Standard: de)
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    setLanguage(urlLang && translations[urlLang] ? urlLang : "de");
+  </script>
+</body>
+</html>
