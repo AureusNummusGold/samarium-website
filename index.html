@@ -1,0 +1,2360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. J. Guido Demedici – Senior Geotechnical, Hydrogeological &amp; Numerical Modeling Capacity</title>
+  <meta name="description" content="On-demand B2B senior technical capacity (36+ years global experience) in complex geotechnical engineering, 2D/3D FEM, HEC-RAS 2D hydraulics, 3D FEFLOW groundwater modeling, geostatistical 3D mineral simulations, peer reviews, and Python GIS pipelines.">
+  <style>
+    :root {
+      --navy-deep: #0b1620;
+      --navy: #12212e;
+      --slate: #22384a;
+      --accent: #b85f22;
+      --accent-hover: #994c18;
+      --accent-soft: #fdf3ec;
+      --bg: #f4f6f8;
+      --surface: #ffffff;
+      --text: #18232d;
+      --muted: #4f606e;
+      --border: #dce3e9;
+      --border-strong: #c5d0da;
+      --radius: 8px;
+      --max-w: 1180px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: var(--slate);
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Sticky Header with Prominent Language Utility Bar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 14px rgba(11, 22, 32, 0.08);
+    }
+
+    .top-utility {
+      background: var(--navy-deep);
+      color: #d5dfe8;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .top-utility-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 9px 0;
+      flex-wrap: wrap;
+    }
+
+    .utility-tagline {
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      color: #c2d1de;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #2ecc71;
+      box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.22);
+      flex-shrink: 0;
+    }
+
+    .lang-bar-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .lang-prompt {
+      font-size: 0.76rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #9bb0c2;
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      padding: 4px;
+      gap: 5px;
+    }
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: #e4ecf2;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+    }
+
+    .lang-btn.active {
+      background: #ffffff;
+      color: var(--navy-deep);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+    }
+
+    .flag-svg {
+      width: 24px;
+      height: 15px;
+      border-radius: 2px;
+      flex-shrink: 0;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18);
+    }
+
+    .lang-code-short {
+      display: none;
+    }
+
+    .main-nav-wrap {
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      min-height: 68px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.76rem;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-top: 2px;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: 6px;
+      transition: background 0.15s ease;
+    }
+
+    .nav-cta:hover {
+      background: var(--accent-hover);
+      color: #ffffff;
+    }
+
+    /* Hero (supports both hero.jpeg and hero.jpg seamlessly) */
+    .hero {
+      position: relative;
+      background-color: var(--navy-deep);
+      background-image:
+        linear-gradient(110deg, rgba(11, 22, 32, 0.9) 0%, rgba(16, 31, 45, 0.8) 55%, rgba(18, 33, 46, 0.64) 100%),
+        url("images/hero.jpeg"),
+        url("images/hero.jpg");
+      background-size: cover;
+      background-position: center;
+      color: #ffffff;
+      padding: 96px 0 92px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #f6d5ba;
+      background: rgba(184, 95, 34, 0.24);
+      border: 1px solid rgba(246, 213, 186, 0.38);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.15rem);
+      font-weight: 700;
+      line-height: 1.14;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.02rem, 1.6vw, 1.18rem);
+      color: #e2ebf2;
+      line-height: 1.65;
+      margin-bottom: 30px;
+      max-width: 700px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.96rem;
+      font-weight: 600;
+      padding: 14px 26px;
+      border-radius: 6px;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline-light {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      font-size: 0.94rem;
+      font-weight: 500;
+      padding: 13px 22px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      transition: background 0.15s ease;
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+    }
+
+    .hero-metrics {
+      background: rgba(11, 22, 32, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: grid;
+      gap: 16px;
+    }
+
+    .hero-metric-item {
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .hero-metric-item:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .hero-metric-val {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #f6d5ba;
+      line-height: 1.25;
+      margin-bottom: 3px;
+    }
+
+    .hero-metric-lbl {
+      font-size: 0.84rem;
+      color: #d6e2ec;
+      line-height: 1.4;
+    }
+
+    /* Sections */
+    section {
+      padding: 82px 0;
+    }
+
+    .section-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 2.7vw, 2.2rem);
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -0.015em;
+      margin-bottom: 16px;
+      line-height: 1.24;
+    }
+
+    .section-intro {
+      font-size: 1.03rem;
+      color: var(--muted);
+      max-width: 780px;
+      margin-bottom: 32px;
+    }
+
+    /* Executive & Client Value Proposition */
+    .value-section {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .exec-prop-box {
+      background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 34px;
+    }
+
+    .exec-prop-box p {
+      font-size: 1.04rem;
+      color: var(--text);
+      line-height: 1.72;
+    }
+
+    .cvp-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .cvp-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 22px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .cvp-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .cvp-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .cvp-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .cvp-card p {
+      font-size: 0.89rem;
+      color: var(--muted);
+      line-height: 1.58;
+    }
+
+    /* 11 Core Specializations */
+    .spec-header-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+
+    .spec-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+
+    .filter-btn.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .spec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 26px 24px;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .spec-card:hover {
+      border-color: #b4c2ce;
+      box-shadow: 0 10px 26px rgba(18, 33, 46, 0.06);
+    }
+
+    .spec-card.featured {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, #12212e 0%, #1c3245 100%);
+      color: #ffffff;
+      border-color: #1c3245;
+      padding: 32px 32px 30px;
+    }
+
+    .spec-card.featured h3 {
+      color: #ffffff;
+      font-size: 1.24rem;
+    }
+
+    .spec-card.featured p {
+      color: #dce6ef;
+      font-size: 0.98rem;
+    }
+
+    .spec-card.featured .spec-num {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .spec-card.featured .spec-tag {
+      background: rgba(255, 255, 255, 0.12);
+      color: #f6d5ba;
+      border-color: rgba(246, 213, 186, 0.28);
+    }
+
+    .spec-card.hidden {
+      display: none;
+    }
+
+    .spec-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .spec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 6px;
+      background: rgba(18, 33, 46, 0.08);
+      color: var(--navy);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      flex-shrink: 0;
+    }
+
+    .spec-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--slate);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .spec-card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+      line-height: 1.32;
+    }
+
+    .spec-card p {
+      font-size: 0.93rem;
+      color: var(--muted);
+      line-height: 1.62;
+    }
+
+    /* Visuals Showcase */
+    .visuals-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 36px;
+    }
+
+    .visual-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .visual-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      background-color: var(--navy);
+    }
+
+    .visual-card figcaption {
+      padding: 15px 20px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    /* Software Stack & Standards */
+    .stack-section {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .stack-section .section-eyebrow {
+      color: #f2b483;
+    }
+
+    .stack-section .section-title {
+      color: #ffffff;
+    }
+
+    .stack-section .section-intro {
+      color: #c5d3df;
+    }
+
+    .stack-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .stack-card {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: var(--radius);
+      padding: 26px 26px 24px;
+    }
+
+    .stack-card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stack-accent-bar {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .stack-card p {
+      font-size: 0.92rem;
+      color: #d4e0ea;
+      line-height: 1.62;
+      margin-bottom: 16px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .tech-pill {
+      font-size: 0.77rem;
+      font-weight: 600;
+      color: #eef4f9;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 4px 10px;
+      border-radius: 4px;
+    }
+
+    /* Profile Section */
+    .profile-section {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .portrait-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(18, 33, 46, 0.07);
+    }
+
+    .portrait-card img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .portrait-caption {
+      padding: 16px 18px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .portrait-caption strong {
+      display: block;
+      font-size: 1.02rem;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .portrait-caption span {
+      display: block;
+      font-size: 0.83rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .profile-text {
+      font-size: 1.04rem;
+      color: var(--text);
+      margin-bottom: 26px;
+    }
+
+    .credentials-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+    }
+
+    .cred-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+    }
+
+    .cred-num {
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .cred-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    /* Contact Section */
+    .contact-section {
+      background: var(--bg);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .contact-lead {
+      font-size: 1.03rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .b2b-notice {
+      font-size: 0.9rem;
+      color: var(--slate);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+      padding: 14px 16px;
+      margin-bottom: 26px;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: 0 8px 22px rgba(18, 33, 46, 0.04);
+    }
+
+    .contact-card h3 {
+      font-size: 1.22rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .contact-reg {
+      font-size: 0.89rem;
+      color: var(--muted);
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      line-height: 1.55;
+    }
+
+    .offices-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .office-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      line-height: 1.55;
+    }
+
+    .office-title {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .office-phone {
+      margin-top: 8px;
+      font-weight: 600;
+    }
+
+    .office-phone a {
+      color: var(--accent);
+    }
+
+    .office-phone a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 0.95rem;
+    }
+
+    .contact-list li {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 10px;
+    }
+
+    .contact-label {
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .contact-value a {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .contact-value a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-deep);
+      color: #c7d2dc;
+      padding: 32px 0;
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-link-btn {
+      background: none;
+      border: none;
+      color: #e4ebf0;
+      font-size: 0.88rem;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-link-btn:hover {
+      color: #ffffff;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(11, 22, 32, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 200;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background: var(--surface);
+      color: var(--text);
+      width: 100%;
+      max-width: 740px;
+      max-height: 86vh;
+      overflow-y: auto;
+      border-radius: var(--radius);
+      padding: 32px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--navy);
+      font-size: 1.25rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      background: var(--border);
+    }
+
+    .modal-dialog h2 {
+      font-size: 1.45rem;
+      color: var(--navy);
+      margin-bottom: 18px;
+      padding-right: 40px;
+    }
+
+    .modal-body h3 {
+      font-size: 1rem;
+      color: var(--navy);
+      margin: 18px 0 6px;
+    }
+
+    .modal-body p {
+      font-size: 0.93rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .modal-body a {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero-metrics {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .hero-metric-item {
+        padding-bottom: 0;
+        border-bottom: none;
+        padding-right: 14px;
+        border-right: 1px solid rgba(255, 255, 255, 0.12);
+      }
+
+      .hero-metric-item:last-child {
+        padding-right: 0;
+        border-right: none;
+      }
+
+      .cvp-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .profile-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .portrait-card {
+        max-width: 320px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .top-utility-inner {
+        justify-content: center;
+      }
+
+      .utility-tagline {
+        display: none;
+      }
+
+      .lang-prompt {
+        display: none;
+      }
+
+      .lang-btn {
+        padding: 6px 10px;
+        font-size: 0.84rem;
+      }
+
+      .spec-grid,
+      .stack-grid,
+      .visuals-grid,
+      .hero-metrics,
+      .offices-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-metric-item {
+        padding-right: 0;
+        border-right: none;
+        padding-bottom: 12px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      }
+
+      .hero-metric-item:last-child {
+        padding-bottom: 0;
+        border-bottom: none;
+      }
+
+      .nav-cta {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .hero {
+        padding: 68px 0 64px;
+      }
+
+      section {
+        padding: 58px 0;
+      }
+
+      .lang-label-full {
+        display: none;
+      }
+
+      .lang-code-short {
+        display: inline;
+      }
+
+      .cvp-grid,
+      .credentials-strip {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-list li {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+
+      .exec-prop-box,
+      .spec-card.featured {
+        padding: 22px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Prominent Language Selector -->
+  <header>
+    <div class="top-utility">
+      <div class="container top-utility-inner">
+        <div class="utility-tagline">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="utilityTag">B2B Senior Technical Capacity · North America &amp; Europe · Short- &amp; Mid-Term Contracts</span>
+        </div>
+
+        <div class="lang-bar-wrap">
+          <span class="lang-prompt" data-i18n="langPrompt">Language:</span>
+          <div class="lang-switcher" role="group" aria-label="Language Selector">
+            <!-- 1. English (Canada Flag - Default) -->
+            <button type="button" class="lang-btn active" data-lang="en" aria-label="English (Canada)">
+              <svg class="flag-svg" viewBox="0 0 64 32" aria-hidden="true">
+                <rect width="16" height="32" x="0" y="0" fill="#D80621"/>
+                <rect width="32" height="32" x="16" y="0" fill="#FFFFFF"/>
+                <rect width="16" height="32" x="48" y="0" fill="#D80621"/>
+                <path fill="#D80621" d="M32 5l1.6 3.5 2.1-0.6-1 5.1 3.8-2.3 0.7 1.6 3.1-0.5-1.2 3 1.4 1-5 3.7 0.8 1.6-5.7-0.8v6.2h-1.2v-6.2l-5.7 0.8 0.8-1.6-5-3.7 1.4-1-1.2-3 3.1 0.5 0.7-1.6 3.8 2.3-1-5.1 2.1 0.6z"/>
+              </svg>
+              <span class="lang-label-full">English</span>
+              <span class="lang-code-short">EN</span>
+            </button>
+
+            <!-- 2. Italiano (Italy Flag) -->
+            <button type="button" class="lang-btn" data-lang="it" aria-label="Italiano (Italia)">
+              <svg class="flag-svg" viewBox="0 0 3 2" aria-hidden="true">
+                <rect width="1" height="2" x="0" fill="#009246"/>
+                <rect width="1" height="2" x="1" fill="#FFFFFF"/>
+                <rect width="1" height="2" x="2" fill="#CE2B37"/>
+              </svg>
+              <span class="lang-label-full">Italiano</span>
+              <span class="lang-code-short">IT</span>
+            </button>
+
+            <!-- 3. Français (France Flag) -->
+            <button type="button" class="lang-btn" data-lang="fr" aria-label="Français (France)">
+              <svg class="flag-svg" viewBox="0 0 3 2" aria-hidden="true">
+                <rect width="1" height="2" x="0" fill="#002395"/>
+                <rect width="1" height="2" x="1" fill="#FFFFFF"/>
+                <rect width="1" height="2" x="2" fill="#ED2939"/>
+              </svg>
+              <span class="lang-label-full">Français</span>
+              <span class="lang-code-short">FR</span>
+            </button>
+
+            <!-- 4. Deutsch (Germany Flag) -->
+            <button type="button" class="lang-btn" data-lang="de" aria-label="Deutsch (Deutschland)">
+              <svg class="flag-svg" viewBox="0 0 3 2" aria-hidden="true">
+                <rect width="3" height="0.6667" y="0" fill="#000000"/>
+                <rect width="3" height="0.6667" y="0.6667" fill="#DD0000"/>
+                <rect width="3" height="0.6667" y="1.3333" fill="#FFCE00"/>
+              </svg>
+              <span class="lang-label-full">Deutsch</span>
+              <span class="lang-code-short">DE</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-nav-wrap">
+      <div class="container nav-bar">
+        <a href="#" class="brand">
+          <span class="brand-name">Dr. J. Guido Demedici</span>
+          <span class="brand-sub" data-i18n="brandSub">Geotechnical Engineering &amp; Applied Geosciences</span>
+        </a>
+
+        <div class="nav-right">
+          <nav aria-label="Main Navigation">
+            <ul class="nav-links">
+              <li><a href="#value" data-i18n="navValue">Value Proposition</a></li>
+              <li><a href="#specializations" data-i18n="navSpecs">Specializations</a></li>
+              <li><a href="#stack" data-i18n="navStack">Software &amp; Standards</a></li>
+              <li><a href="#profile" data-i18n="navProfile">Profile</a></li>
+              <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <a href="mailto:geo@samarium.ca?subject=B2B%20Technical%20Capacity%20Inquiry%20%E2%80%93%20Geotechnical%20%26%20Numerical%20Modeling" class="nav-cta mailto-cta">
+            <span data-i18n="navCta">Request Capacity</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-badge" data-i18n="heroBadge">36+ Years Global Experience · B2B Senior Technical Capacity</div>
+            <h1 data-i18n="heroTitle">Senior Geotechnical, Hydrogeological &amp; Numerical Modeling Solutions</h1>
+            <p class="hero-lead" data-i18n="heroSub">
+              On-demand senior technical capacity for complex geotechnical engineering, hydrological, environmental, geophysical, and mining consultancies facing tight deadlines—delivered with editable native model files and seal-ready draft technical reports.
+            </p>
+            <div class="hero-actions">
+              <a href="mailto:geo@samarium.ca?subject=B2B%20Technical%20Capacity%20Inquiry%20%E2%80%93%20Geotechnical%20%26%20Numerical%20Modeling" class="btn-primary mailto-cta">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-10 5L2 7"/>
+                </svg>
+                <span data-i18n="heroCta">Request a B2B Consultation</span>
+              </a>
+              <a href="#specializations" class="btn-outline-light" data-i18n="heroSecondary">Explore 11 Specializations</a>
+            </div>
+          </div>
+
+          <aside class="hero-metrics" aria-label="Key Highlights">
+            <div class="hero-metric-item">
+              <div class="hero-metric-val" data-i18n="hm1Val">36+ Years</div>
+              <div class="hero-metric-lbl" data-i18n="hm1Lbl">Global field, design &amp; numerical modeling judgment across geotechnics, hydrology, geophysics, and mining</div>
+            </div>
+            <div class="hero-metric-item">
+              <div class="hero-metric-val" data-i18n="hm2Val">B2B Short- &amp; Mid-Term</div>
+              <div class="hero-metric-lbl" data-i18n="hm2Lbl">Flexible senior technical capacity for consultancies and difficult construction sites under tight deadlines</div>
+            </div>
+            <div class="hero-metric-item">
+              <div class="hero-metric-val" data-i18n="hm3Val">Zero Overhead</div>
+              <div class="hero-metric-lbl" data-i18n="hm3Lbl">Editable native FEM, FEFLOW, HEC-RAS &amp; Python deliverables with no permanent headcount</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Executive & Client Value Proposition -->
+    <section id="value" class="value-section">
+      <div class="container">
+        <div class="section-eyebrow" data-i18n="valEyebrow">Executive &amp; Client Value Proposition</div>
+        <h2 class="section-title" data-i18n="valTitle">Why Engineering &amp; Mining Firms Partner With Me</h2>
+
+        <div class="exec-prop-box">
+          <p data-i18n="execPropText">
+            On-demand senior technical capacity for complex geotechnical engineering, hydrological, environmental, geophysical and mining consultancies and difficult construction sites facing tight deadlines. I deliver complex geotechnical and hydrological solutions, 2D/3D geotechnical FEM, unsteady 2D flood and tailings dam-breach hydraulics (HEC-RAS 2D), 3D groundwater and contaminant modeling (FEFLOW), geostatistical 3D mineral simulations, mine closure water forecasting, independent peer reviews, and Python-automated GIS-to-model pipelines. Available exclusively for B2B short-term or mid-term contracts, delivering editable native model files and seal-ready draft technical reports with zero permanent headcount or software license overhead.
+          </p>
+        </div>
+
+        <div class="cvp-grid">
+          <article class="cvp-card">
+            <div class="cvp-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+            </div>
+            <h3 data-i18n="cvp1Title">Immediate Senior Capacity</h3>
+            <p data-i18n="cvp1Desc">Bypass months of senior recruiting. Deploy seasoned engineering and modeling capacity immediately when project schedules compress or unexpected ground issues arise.</p>
+          </article>
+
+          <article class="cvp-card">
+            <div class="cvp-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 data-i18n="cvp2Title">36+ Years Solving Complex Subsurface Problems</h3>
+            <p data-i18n="cvp2Desc">Deep field and analytical mastery across difficult ground conditions, coupled hydro-mechanical behavior, and high-complexity 2D/3D numerical models—delivering defensible, physics-based solutions where textbook approaches fall short.</p>
+          </article>
+
+          <article class="cvp-card">
+            <div class="cvp-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="8" y1="13" x2="16" y2="13"/>
+                <line x1="8" y1="17" x2="13" y2="17"/>
+              </svg>
+            </div>
+            <h3 data-i18n="cvp3Title">Editable Native Models &amp; Draft Reports</h3>
+            <p data-i18n="cvp3Desc">No black-box PDFs. You receive clean, converging native model files, open GIS packages (.gpkg, GeoTIFF), reproducible Python scripts, and seal-ready draft technical reports.</p>
+          </article>
+
+          <article class="cvp-card">
+            <div class="cvp-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/>
+                <path d="M12 18V6"/>
+              </svg>
+            </div>
+            <h3 data-i18n="cvp4Title">Zero Fixed Headcount or License Overhead</h3>
+            <p data-i18n="cvp4Desc">Convert specialized high-end numerical modeling into predictable project-based expenditure—without adding permanent payroll or costly multi-seat software overhead.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 Core Technical Specializations -->
+    <section id="specializations">
+      <div class="container">
+        <div class="spec-header-row">
+          <div>
+            <div class="section-eyebrow" data-i18n="specEyebrow">11 Core Disciplines</div>
+            <h2 class="section-title" data-i18n="specTitle">Core Technical Specializations</h2>
+          </div>
+
+          <div class="spec-filters" role="group" aria-label="Filter Specializations">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="fltAll">All (11)</button>
+            <button type="button" class="filter-btn" data-filter="geotech" data-i18n="fltGeotech">Geotechnical &amp; FEM</button>
+            <button type="button" class="filter-btn" data-filter="water" data-i18n="fltWater">Water &amp; Tailings</button>
+            <button type="button" class="filter-btn" data-filter="mining" data-i18n="fltMining">Mining &amp; Geothermal</button>
+            <button type="button" class="filter-btn" data-filter="review" data-i18n="fltReview">Peer Review &amp; Python/GIS</button>
+          </div>
+        </div>
+
+        <div class="spec-grid">
+          <!-- 01 -->
+          <article class="spec-card featured" data-cat="geotech">
+            <div class="spec-top">
+              <span class="spec-num">01</span>
+              <span class="spec-tag" data-i18n="tagGeotech">Geotechnical &amp; FEM</span>
+            </div>
+            <h3 data-i18n="sp1Title">Complex &amp; Non-Routine Geotechnical Problem-Solving (36+ Years Global Experience)</h3>
+            <p data-i18n="sp1Desc">Decisive, physics-based solutions for difficult ground conditions where textbook methods or inexperienced engineers fail—combining 36 years of global field and design judgment with advanced 2D/3D FEM, limit-equilibrium (LEM), and soil-structure interaction (SSI) modeling for deep excavations, unstable slopes, landslides, tunnels, fractured rock, and complex foundations. Delivered as editable native models and seal-ready draft technical reports for your P.Eng. / P.E. review.</p>
+          </article>
+
+          <!-- 02 -->
+          <article class="spec-card" data-cat="geotech water">
+            <div class="spec-top">
+              <span class="spec-num">02</span>
+              <span class="spec-tag" data-i18n="tagRescue">Rapid Troubleshooting</span>
+            </div>
+            <h3 data-i18n="sp2Title">Numerical Model Rescue &amp; Rapid Geotechnical Troubleshooting</h3>
+            <p data-i18n="sp2Desc">Fast stabilization of non-converging FEM, FEFLOW, and HEC-RAS models plus rapid analytical/numerical fixes for unexpected ground conditions, excavation distress, or regulator review comments.</p>
+          </article>
+
+          <!-- 03 -->
+          <article class="spec-card" data-cat="geotech">
+            <div class="spec-top">
+              <span class="spec-num">03</span>
+              <span class="spec-tag" data-i18n="tagGeotech">Geotechnical &amp; FEM</span>
+            </div>
+            <h3 data-i18n="sp3Title">Complex Geotechnical Design Support &amp; Draft Technical Reporting</h3>
+            <p data-i18n="sp3Desc">Advanced 2D/3D FEM and limit-equilibrium (LEM) engineering for deep excavations, difficult foundations, retaining structures, tunnels, landslides, fractured rock slopes, and soil-structure interaction (SSI), delivered with seal-ready draft reports.</p>
+          </article>
+
+          <!-- 04 -->
+          <article class="spec-card" data-cat="geotech water mining">
+            <div class="spec-top">
+              <span class="spec-num">04</span>
+              <span class="spec-tag" data-i18n="tagTailings">TSF / GISTM</span>
+            </div>
+            <h3 data-i18n="sp4Title">Coupled Hydro-Mechanical FEM &amp; Tailings Facility Stability (TSF / GISTM)</h3>
+            <p data-i18n="sp4Desc">Fully coupled pore-pressure and stress-deformation analyses, Monte Carlo probabilistic sensitivity sweeps, and static/seismic liquefaction screening for tailings dams and deep open-pit slopes.</p>
+          </article>
+
+          <!-- 05 -->
+          <article class="spec-card" data-cat="water">
+            <div class="spec-top">
+              <span class="spec-num">05</span>
+              <span class="spec-tag" data-i18n="tagHydro">Hydraulics · HEC-RAS 2D</span>
+            </div>
+            <h3 data-i18n="sp5Title">2D Floodplain &amp; Tailings Dam-Breach Hydraulics (HEC-RAS 2D)</h3>
+            <p data-i18n="sp5Desc">Unsteady 2D floodplain mapping and non-Newtonian mud/debris-flow dam-breach simulations aligned with FEMA Risk MAP, Canada FHIMP, and CDA/GISTM standards, with clean LiDAR-prepped meshes and GIS layers.</p>
+          </article>
+
+          <!-- 06 -->
+          <article class="spec-card" data-cat="water">
+            <div class="spec-top">
+              <span class="spec-num">06</span>
+              <span class="spec-tag" data-i18n="tagHydrogeo">Hydrogeology · FEFLOW</span>
+            </div>
+            <h3 data-i18n="sp6Title">3D Hydrogeological &amp; Solute Transport Modeling (FEFLOW)</h3>
+            <p data-i18n="sp6Desc">Unstructured 3D groundwater flow and contaminant transport modeling for mine dewatering, tailings seepage, water-rights studies, and remediation plumes (including PFAS), with mass-balance and calibration diagnostics.</p>
+          </article>
+
+          <!-- 07 -->
+          <article class="spec-card" data-cat="mining">
+            <div class="spec-top">
+              <span class="spec-num">07</span>
+              <span class="spec-tag" data-i18n="tagMining">Mining &amp; Geostatistics</span>
+            </div>
+            <h3 data-i18n="sp7Title">3D Deposit Modeling, Geostatistical Mineral Simulation &amp; Mining Data Synthesis</h3>
+            <p data-i18n="sp7Desc">3D geological/structural modeling, historical drillhole validation, lithological correlation, and geostatistical grade simulations (variography, kriging, conditional simulation for gold, lithium-pegmatites, and base metals) supporting NI 43-101 / S-K 1300 QPs.</p>
+          </article>
+
+          <!-- 08 -->
+          <article class="spec-card" data-cat="mining water">
+            <div class="spec-top">
+              <span class="spec-num">08</span>
+              <span class="spec-tag" data-i18n="tagClosure">Mine Closure &amp; ARD</span>
+            </div>
+            <h3 data-i18n="sp8Title">Mine Closure, Reclamation &amp; Long-Term Seepage Forecasting</h3>
+            <p data-i18n="sp8Desc">Multi-decade hydrological and hydrogeological simulations for pit-lake filling, waste-rock cover infiltration, and long-term acid rock drainage (ARD) seepage pathways supporting closure permitting and bonding release.</p>
+          </article>
+
+          <!-- 09 -->
+          <article class="spec-card" data-cat="mining geotech">
+            <div class="spec-top">
+              <span class="spec-num">09</span>
+              <span class="spec-tag" data-i18n="tagGeothermal">Geothermal &amp; THM</span>
+            </div>
+            <h3 data-i18n="sp9Title">Geothermal Plumes &amp; Coupled Thermal-Hydro-Mechanical (THM) Analysis</h3>
+            <p data-i18n="sp9Desc">Coupled 3D heat, fluid, and mechanical modeling for geothermal reservoirs, large borehole thermal arrays, mine-water geothermal, and northern permafrost thaw-settlement stability (Yukon, NWT, Alaska).</p>
+          </article>
+
+          <!-- 10 -->
+          <article class="spec-card" data-cat="review">
+            <div class="spec-top">
+              <span class="spec-num">10</span>
+              <span class="spec-tag" data-i18n="tagReview">Independent Audit</span>
+            </div>
+            <h3 data-i18n="sp10Title">Independent Third-Party Model &amp; Geotechnical Peer Reviews</h3>
+            <p data-i18n="sp10Desc">Objective pre-submission red-flag audits of geotechnical designs, mesh quality, constitutive parameters, boundary conditions, and calibration credibility for regulators, ITRBs, and M&amp;A due diligence.</p>
+          </article>
+
+          <!-- 11 -->
+          <article class="spec-card" data-cat="review">
+            <div class="spec-top">
+              <span class="spec-num">11</span>
+              <span class="spec-tag" data-i18n="tagPython">Python &amp; GIS Automation</span>
+            </div>
+            <h3 data-i18n="sp11Title">Python-Automated GIS-to-Model Pipelines</h3>
+            <p data-i18n="sp11Desc">Reproducible Python workflows for LiDAR/DEM conditioning, borehole and geotechnical lab QC, automated HEC-RAS .hdf and FEFLOW ifm batch extraction, and open GIS deliverables (.gpkg, GeoTIFF, NAD83/UTM) compatible with ArcGIS Pro and QGIS.</p>
+          </article>
+        </div>
+
+        <!-- Technical Visuals (auto-fallback between .jpeg and .jpg) -->
+        <div class="visuals-grid">
+          <figure class="visual-card">
+            <img src="images/fem-model.jpeg" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='images/fem-model.jpg';}" alt="3D finite-element modeling of groundwater flow, thermal plumes, and coupled hydro-mechanical behavior">
+            <figcaption data-i18n="vis1Caption">2D/3D Numerical Modeling: Coupled Hydro-Mechanical FEM, 3D FEFLOW Groundwater &amp; Thermal Plumes, and Unsteady HEC-RAS 2D Hydraulics</figcaption>
+          </figure>
+
+          <figure class="visual-card">
+            <img src="images/drill-core.jpeg" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='images/drill-core.jpg';}" alt="Mineralized rock drill cores from geological exploration and deposit evaluation">
+            <figcaption data-i18n="vis2Caption">Mining, Exploration &amp; Geotechnical Field Judgment: Drillhole Validation, 3D Deposit Modeling, and Geostatistical Simulation</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Software Stack & Regulatory Frameworks -->
+    <section id="stack" class="stack-section">
+      <div class="container">
+        <div class="section-eyebrow" data-i18n="stackEyebrow">Tools &amp; Compliance</div>
+        <h2 class="section-title" data-i18n="stackTitle">Technical Software Stack &amp; Regulatory Frameworks</h2>
+        <p class="section-intro" data-i18n="stackIntro">
+          Industry-standard numerical modeling platforms, automated Python/GIS pipelines, and full alignment with North American and European engineering standards.
+        </p>
+
+        <div class="stack-grid">
+          <!-- Stack 1 -->
+          <article class="stack-card">
+            <h3><span class="stack-accent-bar" aria-hidden="true"></span><span data-i18n="st1Title">Hydrogeology &amp; Surface Hydraulics</span></h3>
+            <p data-i18n="st1Desc">FEFLOW (unstructured 3D flow, heat &amp; solute transport, Python ifm API), HEC-RAS 2D (Unsteady Flow, Dam Breach, Non-Newtonian Mud/Debris Flow), MODFLOW, BASEMENT.</p>
+            <div class="pill-row">
+              <span class="tech-pill">FEFLOW 3D</span>
+              <span class="tech-pill">Python ifm API</span>
+              <span class="tech-pill">HEC-RAS 2D</span>
+              <span class="tech-pill">Non-Newtonian Breach</span>
+              <span class="tech-pill">MODFLOW</span>
+              <span class="tech-pill">BASEMENT</span>
+            </div>
+          </article>
+
+          <!-- Stack 2 -->
+          <article class="stack-card">
+            <h3><span class="stack-accent-bar" aria-hidden="true"></span><span data-i18n="st2Title">Geotechnical &amp; Numerical FEM / LEM</span></h3>
+            <p data-i18n="st2Desc">PLAXIS 2D/3D, Rocscience Suite (RS2, RS3, Slide2, Slide3), GeoStudio (SEEP/W, SIGMA/W, SLOPE/W), FLAC2D/3D, Monte Carlo probabilistic slope and deformation analysis.</p>
+            <div class="pill-row">
+              <span class="tech-pill">PLAXIS 2D/3D</span>
+              <span class="tech-pill">RS2 / RS3</span>
+              <span class="tech-pill">Slide2 / Slide3</span>
+              <span class="tech-pill">SEEP/W · SIGMA/W · SLOPE/W</span>
+              <span class="tech-pill">FLAC2D/3D</span>
+              <span class="tech-pill">Monte Carlo</span>
+            </div>
+          </article>
+
+          <!-- Stack 3 -->
+          <article class="stack-card">
+            <h3><span class="stack-accent-bar" aria-hidden="true"></span><span data-i18n="st3Title">GIS, Geostatistics &amp; Automation</span></h3>
+            <p data-i18n="st3Desc">Python (geopandas, rasterio, h5py, pandas, numpy, scipy, matplotlib, pyproj, GDAL, PEST/pyEMU), QGIS, ArcGIS Pro-compatible open formats (.gpkg, GeoTIFF, Shapefiles in NAD83/UTM), 3D deposit modeling, variography, kriging, and stochastic conditional simulation.</p>
+            <div class="pill-row">
+              <span class="tech-pill">Python · GDAL</span>
+              <span class="tech-pill">PEST / pyEMU</span>
+              <span class="tech-pill">h5py / rasterio</span>
+              <span class="tech-pill">QGIS &amp; ArcGIS Pro (.gpkg)</span>
+              <span class="tech-pill">NAD83 / UTM</span>
+              <span class="tech-pill">Kriging &amp; Simulation</span>
+            </div>
+          </article>
+
+          <!-- Stack 4 -->
+          <article class="stack-card">
+            <h3><span class="stack-accent-bar" aria-hidden="true"></span><span data-i18n="st4Title">North American &amp; International Standards</span></h3>
+            <p data-i18n="st4Desc">CDA Dam Safety Guidelines, GISTM, NI 43-101, SEC S-K 1300, FEMA Risk MAP, Canada FHIMP, Eurocode 7 / ÖNORM, and NTC 2018 (North American deliverables executed strictly under client P.Eng. / P.Geo. / P.E. / P.G. / QP supervision).</p>
+            <div class="pill-row">
+              <span class="tech-pill">CDA / GISTM</span>
+              <span class="tech-pill">NI 43-101</span>
+              <span class="tech-pill">SEC S-K 1300</span>
+              <span class="tech-pill">FEMA Risk MAP</span>
+              <span class="tech-pill">Canada FHIMP</span>
+              <span class="tech-pill">Eurocode 7 / ÖNORM</span>
+              <span class="tech-pill">NTC 2018</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile / Experience Section -->
+    <section id="profile" class="profile-section">
+      <div class="container">
+        <div class="profile-grid">
+          <figure class="portrait-card">
+            <img src="images/portrait.jpg" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='images/portrait.jpeg';}" alt="Dr. J. Guido Demedici – Geologist, Geotechnical Engineer, Hydrologist, Full Member of Engineers Europe">
+            <figcaption class="portrait-caption">
+              <strong>Dr. J. Guido Demedici</strong>
+              <span data-i18n="portraitRole">Geologist · Geotechnical Engineer · Hydrologist · Full Member of Engineers Europe</span>
+            </figcaption>
+          </figure>
+
+          <div>
+            <div class="section-eyebrow" data-i18n="profileEyebrow">Profile &amp; Credentials</div>
+            <h2 class="section-title" data-i18n="profileTitle">36+ Years of Global Technical Precision</h2>
+            <p class="profile-text" data-i18n="profileText">
+              Complex subsurface, mining, and water-engineering challenges demand far more than standard software templates—they require deep geological judgment paired with rigorous numerical verification. With over 36 years of international experience across geotechnical engineering, hydrogeology, surface hydraulics, geothermal systems, resource geology, and regulatory permitting, I provide independent technical assessments, stabilized numerical models, and regulator-ready documentation for engineering firms and project owners worldwide.
+            </p>
+
+            <div class="credentials-strip">
+              <div class="cred-box">
+                <div class="cred-num">36+</div>
+                <div class="cred-label" data-i18n="credYears">Years of global field &amp; modeling experience</div>
+              </div>
+              <div class="cred-box">
+                <div class="cred-num">n. 369</div>
+                <div class="cred-label" data-i18n="credAlbo">Order of Geologists of Trentino-Alto Adige (Sec. A)</div>
+              </div>
+              <div class="cred-box">
+                <div class="cred-num">00037414</div>
+                <div class="cred-label" data-i18n="credEngEur">Full Member of Engineers Europe</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <div class="section-eyebrow" data-i18n="contactEyebrow">Direct B2B Contact</div>
+            <h2 class="section-title" data-i18n="contactTitle">Discuss Your Project Scope &amp; Timeline</h2>
+            <p class="contact-lead" data-i18n="contactText">
+              Facing a tight submission deadline, a non-converging numerical model, or a complex geotechnical or hydrogeological problem? Get in touch directly for a confidential, non-binding discussion on scope, deliverables, and availability.
+            </p>
+            <div class="b2b-notice" data-i18n="b2bNotice">
+              Available exclusively for B2B short-term or mid-term contracts—delivering editable native model files and seal-ready draft technical reports with zero permanent headcount or software license overhead.
+            </div>
+            <a href="mailto:geo@samarium.ca?subject=B2B%20Technical%20Capacity%20Inquiry%20%E2%80%93%20Geotechnical%20%26%20Numerical%20Modeling" class="btn-primary mailto-cta">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-10 5L2 7"/>
+              </svg>
+              <span data-i18n="contactBtn">Send an Email</span>
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <h3>Dr. J. Guido Demedici</h3>
+            <p class="contact-reg">
+              <span data-i18n="contactReg1">Geologist – Registered with the Order of Geologists of Trentino-Alto Adige, Section A – n. 369</span><br>
+              <span data-i18n="contactReg2">Full member of Engineers Europe n. 00037414</span>
+            </p>
+
+            <div class="offices-grid">
+              <div class="office-box">
+                <div class="office-title" data-i18n="officeCaTitle">Canada Office</div>
+                <div>
+                  999 Canada Place, Suite 404<br>
+                  Vancouver, BC, V6C3E2<br>
+                  <span data-i18n="countryCa">Canada</span>
+                </div>
+                <div class="office-phone">
+                  <a href="tel:+15616750566">+1 561 6750566</a>
+                </div>
+              </div>
+
+              <div class="office-box">
+                <div class="office-title" data-i18n="officeItTitle">Italy Office</div>
+                <div>
+                  Piazza Fiera 1<br>
+                  39100 Bolzano (BZ)<br>
+                  <span data-i18n="countryIt">Italy</span>
+                </div>
+                <div class="office-phone">
+                  <a href="tel:+3904711432002">+39 04711 432002</a>
+                </div>
+              </div>
+            </div>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Email</span>
+                <span class="contact-value"><a href="mailto:geo@samarium.ca" class="mailto-direct">geo@samarium.ca</a></span>
+              </li>
+
+              <li>
+                <span class="contact-label">PEC</span>
+                <span class="contact-value"><a href="mailto:dr.demedici@pec.it">dr.demedici@pec.it</a></span>
+              </li>
+
+              <!-- ============================================================
+                   PLACEHOLDER PARTITA IVA (P.IVA):
+                   Once available, remove the comment tags above and below
+                   and enter your VAT / P.IVA number.
+              ============================================================ -->
+              <!--
+              <li>
+                <span class="contact-label">P.IVA</span>
+                <span class="contact-value">IT 00000000000</span>
+              </li>
+              -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        &copy; <span id="year">2026</span> Dr. J. Guido Demedici &middot; Vancouver (BC) &middot; Bolzano (BZ)
+        <!-- PLACEHOLDER P.IVA IN FOOTER:
+        &middot; P.IVA IT 00000000000
+        -->
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" id="open-imprint" data-i18n="footerImprint">Legal Notice</button>
+        <button type="button" class="footer-link-btn" id="open-privacy" data-i18n="footerPrivacy">Privacy Policy</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal: Legal Notice / Imprint -->
+  <div class="modal-backdrop" id="modal-imprint" role="dialog" aria-modal="true" aria-labelledby="imprint-heading">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      <h2 id="imprint-heading" data-i18n="imprintTitle">Legal Notice</h2>
+      <div class="modal-body" id="imprint-content"></div>
+    </div>
+  </div>
+
+  <!-- Modal: Privacy Policy -->
+  <div class="modal-backdrop" id="modal-privacy" role="dialog" aria-modal="true" aria-labelledby="privacy-heading">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close">&times;</button>
+      <h2 id="privacy-heading" data-i18n="privacyTitle">Privacy Policy (GDPR)</h2>
+      <div class="modal-body" id="privacy-content"></div>
+    </div>
+  </div>
+
+  <script>
+    const EMAIL_ADDRESS = "geo@samarium.ca";
+    const PHONE_CA = "+1 561 6750566";
+    const PHONE_IT = "+39 04711 432002";
+
+    // =========================================================================
+    // PLACEHOLDER FOR PARTITA IVA IN LEGAL NOTICE:
+    // Once available, enter your VAT / P.IVA number inside the quotes below
+    // (e.g., "IT 12345678901"). While empty (""), it remains hidden.
+    // =========================================================================
+    const PARTITA_IVA = "";
+
+    const translations = {
+      en: {
+        pageTitle: "Dr. J. Guido Demedici – Senior Geotechnical, Hydrogeological & Numerical Modeling Capacity",
+        utilityTag: "B2B Senior Technical Capacity · North America & Europe · Short- & Mid-Term Contracts",
+        langPrompt: "Language:",
+        brandSub: "Geotechnical Engineering & Applied Geosciences",
+        navValue: "Value Proposition",
+        navSpecs: "Specializations",
+        navStack: "Software & Standards",
+        navProfile: "Profile",
+        navContact: "Contact",
+        navCta: "Request Capacity",
+        heroBadge: "36+ Years Global Experience · B2B Senior Technical Capacity",
+        heroTitle: "Senior Geotechnical, Hydrogeological & Numerical Modeling Solutions",
+        heroSub: "On-demand senior technical capacity for complex geotechnical engineering, hydrological, environmental, geophysical, and mining consultancies facing tight deadlines—delivered with editable native model files and seal-ready draft technical reports.",
+        heroCta: "Request a B2B Consultation",
+        heroSecondary: "Explore 11 Specializations",
+        mailSubject: "B2B Technical Capacity Inquiry – Geotechnical & Numerical Modeling",
+        hm1Val: "36+ Years",
+        hm1Lbl: "Global field, design & numerical modeling judgment across geotechnics, hydrology, geophysics, and mining",
+        hm2Val: "B2B Short- & Mid-Term",
+        hm2Lbl: "Flexible senior technical capacity for consultancies and difficult construction sites under tight deadlines",
+        hm3Val: "Zero Overhead",
+        hm3Lbl: "Editable native FEM, FEFLOW, HEC-RAS & Python deliverables with no permanent headcount",
+        valEyebrow: "Executive & Client Value Proposition",
+        valTitle: "Why Engineering & Mining Firms Partner With Me",
+        execPropText: "On-demand senior technical capacity for complex geotechnical engineering, hydrological, environmental, geophysical and mining consultancies and difficult construction sites facing tight deadlines. I deliver complex geotechnical and hydrological solutions, 2D/3D geotechnical FEM, unsteady 2D flood and tailings dam-breach hydraulics (HEC-RAS 2D), 3D groundwater and contaminant modeling (FEFLOW), geostatistical 3D mineral simulations, mine closure water forecasting, independent peer reviews, and Python-automated GIS-to-model pipelines. Available exclusively for B2B short-term or mid-term contracts, delivering editable native model files and seal-ready draft technical reports with zero permanent headcount or software license overhead.",
+        cvp1Title: "Immediate Senior Capacity",
+        cvp1Desc: "Bypass months of senior recruiting. Deploy seasoned engineering and modeling capacity immediately when project schedules compress or unexpected ground issues arise.",
+        cvp2Title: "36+ Years Solving Complex Subsurface Problems",
+        cvp2Desc: "Deep field and analytical mastery across difficult ground conditions, coupled hydro-mechanical behavior, and high-complexity 2D/3D numerical models—delivering defensible, physics-based solutions where textbook approaches fall short.",
+        cvp3Title: "Editable Native Models & Draft Reports",
+        cvp3Desc: "No black-box PDFs. You receive clean, converging native model files, open GIS packages (.gpkg, GeoTIFF), reproducible Python scripts, and seal-ready draft technical reports.",
+        cvp4Title: "Zero Fixed Headcount or License Overhead",
+        cvp4Desc: "Convert specialized high-end numerical modeling into predictable project-based expenditure—without adding permanent payroll or costly multi-seat software overhead.",
+        specEyebrow: "11 Core Disciplines",
+        specTitle: "Core Technical Specializations",
+        fltAll: "All (11)",
+        fltGeotech: "Geotechnical & FEM",
+        fltWater: "Water & Tailings",
+        fltMining: "Mining & Geothermal",
+        fltReview: "Peer Review & Python/GIS",
+        tagGeotech: "Geotechnical & FEM",
+        tagRescue: "Rapid Troubleshooting",
+        tagTailings: "TSF / GISTM",
+        tagHydro: "Hydraulics · HEC-RAS 2D",
+        tagHydrogeo: "Hydrogeology · FEFLOW",
+        tagMining: "Mining & Geostatistics",
+        tagClosure: "Mine Closure & ARD",
+        tagGeothermal: "Geothermal & THM",
+        tagReview: "Independent Audit",
+        tagPython: "Python & GIS Automation",
+        sp1Title: "Complex & Non-Routine Geotechnical Problem-Solving (36+ Years Global Experience)",
+        sp1Desc: "Decisive, physics-based solutions for difficult ground conditions where textbook methods or inexperienced engineers fail—combining 36 years of global field and design judgment with advanced 2D/3D FEM, limit-equilibrium (LEM), and soil-structure interaction (SSI) modeling for deep excavations, unstable slopes, landslides, tunnels, fractured rock, and complex foundations. Delivered as editable native models and seal-ready draft technical reports for your P.Eng. / P.E. review.",
+        sp2Title: "Numerical Model Rescue & Rapid Geotechnical Troubleshooting",
+        sp2Desc: "Fast stabilization of non-converging FEM, FEFLOW, and HEC-RAS models plus rapid analytical/numerical fixes for unexpected ground conditions, excavation distress, or regulator review comments.",
+        sp3Title: "Complex Geotechnical Design Support & Draft Technical Reporting",
+        sp3Desc: "Advanced 2D/3D FEM and limit-equilibrium (LEM) engineering for deep excavations, difficult foundations, retaining structures, tunnels, landslides, fractured rock slopes, and soil-structure interaction (SSI), delivered with seal-ready draft reports.",
+        sp4Title: "Coupled Hydro-Mechanical FEM & Tailings Facility Stability (TSF / GISTM)",
+        sp4Desc: "Fully coupled pore-pressure and stress-deformation analyses, Monte Carlo probabilistic sensitivity sweeps, and static/seismic liquefaction screening for tailings dams and deep open-pit slopes.",
+        sp5Title: "2D Floodplain & Tailings Dam-Breach Hydraulics (HEC-RAS 2D)",
+        sp5Desc: "Unsteady 2D floodplain mapping and non-Newtonian mud/debris-flow dam-breach simulations aligned with FEMA Risk MAP, Canada FHIMP, and CDA/GISTM standards, with clean LiDAR-prepped meshes and GIS layers.",
+        sp6Title: "3D Hydrogeological & Solute Transport Modeling (FEFLOW)",
+        sp6Desc: "Unstructured 3D groundwater flow and contaminant transport modeling for mine dewatering, tailings seepage, water-rights studies, and remediation plumes (including PFAS), with mass-balance and calibration diagnostics.",
+        sp7Title: "3D Deposit Modeling, Geostatistical Mineral Simulation & Mining Data Synthesis",
+        sp7Desc: "3D geological/structural modeling, historical drillhole validation, lithological correlation, and geostatistical grade simulations (variography, kriging, conditional simulation for gold, lithium-pegmatites, and base metals) supporting NI 43-101 / S-K 1300 QPs.",
+        sp8Title: "Mine Closure, Reclamation & Long-Term Seepage Forecasting",
+        sp8Desc: "Multi-decade hydrological and hydrogeological simulations for pit-lake filling, waste-rock cover infiltration, and long-term acid rock drainage (ARD) seepage pathways supporting closure permitting and bonding release.",
+        sp9Title: "Geothermal Plumes & Coupled Thermal-Hydro-Mechanical (THM) Analysis",
+        sp9Desc: "Coupled 3D heat, fluid, and mechanical modeling for geothermal reservoirs, large borehole thermal arrays, mine-water geothermal, and northern permafrost thaw-settlement stability (Yukon, NWT, Alaska).",
+        sp10Title: "Independent Third-Party Model & Geotechnical Peer Reviews",
+        sp10Desc: "Objective pre-submission red-flag audits of geotechnical designs, mesh quality, constitutive parameters, boundary conditions, and calibration credibility for regulators, ITRBs, and M&A due diligence.",
+        sp11Title: "Python-Automated GIS-to-Model Pipelines",
+        sp11Desc: "Reproducible Python workflows for LiDAR/DEM conditioning, borehole and geotechnical lab QC, automated HEC-RAS .hdf and FEFLOW ifm batch extraction, and open GIS deliverables (.gpkg, GeoTIFF, NAD83/UTM) compatible with ArcGIS Pro and QGIS.",
+        vis1Caption: "2D/3D Numerical Modeling: Coupled Hydro-Mechanical FEM, 3D FEFLOW Groundwater & Thermal Plumes, and Unsteady HEC-RAS 2D Hydraulics",
+        vis2Caption: "Mining, Exploration & Geotechnical Field Judgment: Drillhole Validation, 3D Deposit Modeling, and Geostatistical Simulation",
+        stackEyebrow: "Tools & Compliance",
+        stackTitle: "Technical Software Stack & Regulatory Frameworks",
+        stackIntro: "Industry-standard numerical modeling platforms, automated Python/GIS pipelines, and full alignment with North American and European engineering standards.",
+        st1Title: "Hydrogeology & Surface Hydraulics",
+        st1Desc: "FEFLOW (unstructured 3D flow, heat & solute transport, Python ifm API), HEC-RAS 2D (Unsteady Flow, Dam Breach, Non-Newtonian Mud/Debris Flow), MODFLOW, BASEMENT.",
+        st2Title: "Geotechnical & Numerical FEM / LEM",
+        st2Desc: "PLAXIS 2D/3D, Rocscience Suite (RS2, RS3, Slide2, Slide3), GeoStudio (SEEP/W, SIGMA/W, SLOPE/W), FLAC2D/3D, Monte Carlo probabilistic slope and deformation analysis.",
+        st3Title: "GIS, Geostatistics & Automation",
+        st3Desc: "Python (geopandas, rasterio, h5py, pandas, numpy, scipy, matplotlib, pyproj, GDAL, PEST/pyEMU), QGIS, ArcGIS Pro-compatible open formats (.gpkg, GeoTIFF, Shapefiles in NAD83/UTM), 3D deposit modeling, variography, kriging, and stochastic conditional simulation.",
+        st4Title: "North American & International Standards",
+        st4Desc: "CDA Dam Safety Guidelines, GISTM, NI 43-101, SEC S-K 1300, FEMA Risk MAP, Canada FHIMP, Eurocode 7 / ÖNORM, and NTC 2018 (North American deliverables executed strictly under client P.Eng. / P.Geo. / P.E. / P.G. / QP supervision).",
+        portraitRole: "Geologist · Geotechnical Engineer · Hydrologist · Full Member of Engineers Europe",
+        profileEyebrow: "Profile & Credentials",
+        profileTitle: "36+ Years of Global Technical Precision",
+        profileText: "Complex subsurface, mining, and water-engineering challenges demand far more than standard software templates—they require deep geological judgment paired with rigorous numerical verification. With over 36 years of international experience across geotechnical engineering, hydrogeology, surface hydraulics, geothermal systems, resource geology, and regulatory permitting, I provide independent technical assessments, stabilized numerical models, and regulator-ready documentation for engineering firms and project owners worldwide.",
+        credYears: "Years of global field & modeling experience",
+        credAlbo: "Order of Geologists of Trentino-Alto Adige (Sec. A)",
+        credEngEur: "Full Member of Engineers Europe",
+        contactEyebrow: "Direct B2B Contact",
+        contactTitle: "Discuss Your Project Scope & Timeline",
+        contactText: "Facing a tight submission deadline, a non-converging numerical model, or a complex geotechnical or hydrogeological problem? Get in touch directly for a confidential, non-binding discussion on scope, deliverables, and availability.",
+        b2bNotice: "Available exclusively for B2B short-term or mid-term contracts—delivering editable native model files and seal-ready draft technical reports with zero permanent headcount or software license overhead.",
+        contactBtn: "Send an Email",
+        contactReg1: "Geologist – Registered with the Order of Geologists of Trentino-Alto Adige, Section A – n. 369",
+        contactReg2: "Full member of Engineers Europe n. 00037414",
+        officeCaTitle: "Canada Office",
+        officeItTitle: "Italy Office",
+        countryCa: "Canada",
+        countryIt: "Italy",
+        footerImprint: "Legal Notice",
+        footerPrivacy: "Privacy Policy",
+        imprintTitle: "Legal Notice",
+        privacyTitle: "Privacy Policy (GDPR)"
+      },
+
+      it: {
+        pageTitle: "Dr. J. Guido Demedici – Supporto Tecnico Senior in Geotecnica, Idrogeologia e Modellazione Numerica",
+        utilityTag: "Capacità Tecnica Senior B2B · Nord America ed Europa · Contratti a Breve e Medio Termine",
+        langPrompt: "Lingua:",
+        brandSub: "Ingegneria Geotecnica e Geoscienze Applicate",
+        navValue: "Proposta di Valore",
+        navSpecs: "Specializzazioni",
+        navStack: "Software e Normative",
+        navProfile: "Profilo",
+        navContact: "Contatti",
+        navCta: "Richiedi Disponibilità",
+        heroBadge: "Oltre 36 anni di esperienza globale · Capacità Tecnica Senior B2B",
+        heroTitle: "Soluzioni Senior in Geotecnica, Idrogeologia e Modellazione Numerica",
+        heroSub: "Capacità tecnica senior su richiesta per società di ingegneria geotecnica complessa, idrologia, ambiente, geofisica e settore minerario alle prese con scadenze stringenti—con file di modello nativi modificabili e relazioni tecniche pronte per la firma.",
+        heroCta: "Richiedi una Consulenza B2B",
+        heroSecondary: "Esplora le 11 Specializzazioni",
+        mailSubject: "Richiesta Supporto Tecnico B2B – Geotecnica e Modellazione Numerica",
+        hm1Val: "36+ Anni",
+        hm1Lbl: "Esperienza globale sul campo, progettuale e numerica in geotecnica, idrologia, geofisica e settore minerario",
+        hm2Val: "B2B Breve / Medio Termine",
+        hm2Lbl: "Capacità tecnica senior flessibile per società di consulenza e cantieri complessi con scadenze serrate",
+        hm3Val: "Zero Costi Fissi",
+        hm3Lbl: "Modelli nativi modificabili FEM, FEFLOW, HEC-RAS e pipeline Python senza personale fisso",
+        valEyebrow: "Proposta di Valore per il Cliente",
+        valTitle: "Perché Studi di Ingegneria e Società Minerarie Collaborano con Me",
+        execPropText: "Capacità tecnica senior su richiesta per società di ingegneria geotecnica complessa, idrologia, consulenza ambientale, geofisica e mineraria e per cantieri difficili con scadenze serrate. Fornisco soluzioni geotecniche e idrologiche complesse, modellazione geotecnica FEM 2D/3D, idraulica 2D in moto vario per alluvioni e rottura di dighe di sterili (HEC-RAS 2D), modellazione 3D delle acque sotterranee e del trasporto di contaminanti (FEFLOW), simulazioni geostatistiche 3D di giacimenti minerari, previsioni idrologiche per la chiusura di miniere, peer review indipendenti e pipeline GIS-modello automatizzate in Python. Disponibile esclusivamente per contratti B2B a breve o medio termine, con consegna di file di modello nativi modificabili e bozze di relazioni tecniche pronte per la firma, senza costi fissi di personale né di licenze software.",
+        cvp1Title: "Capacità Senior Immediata",
+        cvp1Desc: "Evitate mesi di ricerca di personale senior. Integrate subito capacità ingegneristica e di modellazione di alto livello quando i tempi si restringono o emergono criticità in cantiere.",
+        cvp2Title: "36+ Anni su Problemi Complessi del Sottosuolo",
+        cvp2Desc: "Profonda padronanza sul campo e analitica per terreni difficili, fenomeni idro-meccanici accoppiati e modelli numerici 2D/3D ad alta complessità—con soluzioni rigorose basate sulla fisica dove i metodi da manuale non bastano.",
+        cvp3Title: "Modelli Nativi e Relazioni Pronte",
+        cvp3Desc: "Nessuna scatola nera. Ricevete file di modello nativi stabilizzati e modificabili, dati GIS aperti (.gpkg, GeoTIFF), script Python riproducibili e relazioni tecniche pronte per la revisione finale.",
+        cvp4Title: "Zero Costi Fissi di Personale e Licenze",
+        cvp4Desc: "Trasformate la modellazione numerica specialistica in un costo di progetto prevedibile, senza appesantire l'organico permanente né sostenere ulteriori licenze software.",
+        specEyebrow: "11 Aree Specialistiche",
+        specTitle: "Specializzazioni Tecniche Principali",
+        fltAll: "Tutte (11)",
+        fltGeotech: "Geotecnica & FEM",
+        fltWater: "Acque & Bacini Sterili",
+        fltMining: "Minerario & Geotermia",
+        fltReview: "Peer Review & Python/GIS",
+        tagGeotech: "Geotecnica & FEM",
+        tagRescue: "Risoluzione Rapida",
+        tagTailings: "TSF / GISTM",
+        tagHydro: "Idraulica · HEC-RAS 2D",
+        tagHydrogeo: "Idrogeologia · FEFLOW",
+        tagMining: "Minerario & Geostatistica",
+        tagClosure: "Chiusura Miniere & ARD",
+        tagGeothermal: "Geotermia & THM",
+        tagReview: "Audit Indipendente",
+        tagPython: "Automazione Python & GIS",
+        sp1Title: "Risoluzione di Problemi Geotecnici Complessi e Non Routinari (36+ Anni di Esperienza Globale)",
+        sp1Desc: "Soluzioni decisive basate sulla fisica del terreno per condizioni difficili dove i metodi convenzionali falliscono—combinando 36 anni di giudizio geologico-progettuale globale con modellazione avanzata FEM 2D/3D, equilibrio limite (LEM) e interazione terreno-struttura (SSI) per scavi profondi, versanti instabili, frane, gallerie, ammassi rocciosi fratturati e fondazioni complesse. Consegna di modelli nativi modificabili e bozze di relazioni tecniche pronte per la revisione P.Eng. / P.E.",
+        sp2Title: "Recupero di Modelli Numerici e Troubleshooting Geotecnico Rapido",
+        sp2Desc: "Stabilizzazione rapida di modelli FEM, FEFLOW e HEC-RAS non convergenti, affiancata da soluzioni analitiche e numeriche tempestive per imprevisti in cantiere, criticità di scavo o osservazioni degli enti regolatori.",
+        sp3Title: "Supporto alla Progettazione Geotecnica Complessa e Relazioni Tecniche",
+        sp3Desc: "Ingegneria avanzata FEM 2D/3D ed equilibrio limite (LEM) per scavi profondi, fondazioni difficili, opere di sostegno, gallerie, frane, pendii in roccia fratturata e interazione terreno-struttura (SSI), con bozze di relazioni pronte per la firma.",
+        sp4Title: "FEM Idro-Meccanico Accoppiato e Stabilità di Bacini di Decantazione (TSF / GISTM)",
+        sp4Desc: "Analisi completamente accoppiate pressioni interstiziali–tensioni–deformazioni, analisi probabilistiche di sensibilità Monte Carlo e valutazioni di liquefazione statica e sismica per dighe di sterili (tailings) e scarpate di miniere a cielo aperto.",
+        sp5Title: "Idraulica 2D di Piane Alluvionali e Rottura Dighe di Sterili (HEC-RAS 2D)",
+        sp5Desc: "Mappatura alluvionale 2D in moto vario e simulazioni di rottura diga con flussi non newtoniani di fango e detriti conformi a FEMA Risk MAP, Canada FHIMP e CDA/GISTM, con mesh ottimizzate da LiDAR e layer GIS puliti.",
+        sp6Title: "Modellazione Idrogeologica 3D e Trasporto di Soluti (FEFLOW)",
+        sp6Desc: "Modellazione 3D non strutturata di flusso idrico sotterraneo e trasporto di contaminanti per drenaggio minerario (dewatering), filtrazione da tailings, diritti idrici e plume di bonifica (inclusi PFAS), con diagnostica di bilancio di massa e calibrazione.",
+        sp7Title: "Modellazione 3D di Giacimenti, Simulazione Geostatistica e Sintesi Dati Minerari",
+        sp7Desc: "Modellazione geologico-strutturale 3D, validazione di sondaggi storici, correlazione litologica e simulazioni geostatistiche dei tenori (variografia, kriging, simulazione condizionata per oro, pegmatiti a litio e metalli di base) a supporto dei QP NI 43-101 / S-K 1300.",
+        sp8Title: "Chiusura di Miniere, Recupero Ambientale e Previsioni di Filtrazione a Lungo Termine",
+        sp8Desc: "Simulazioni idrologiche e idrogeologiche pluridecennali per il riempimento di laghi di cava (pit-lake), infiltrazione in coperture di sterili e percorsi di drenaggio acido di miniera (ARD) a supporto delle autorizzazioni di chiusura e dello svincolo fideiussorio.",
+        sp9Title: "Plume Geotermici e Analisi Termo-Idro-Meccanica Accoppiata (THM)",
+        sp9Desc: "Modellazione 3D accoppiata termica, idraulica e meccanica per serbatoi geotermici, grandi campi sonde geotermiche, geotermia da acque di miniera e stabilità da disgelo del permafrost artico (Yukon, NWT, Alaska).",
+        sp10Title: "Peer Review Indipendenti di Modelli Numerici e Progetti Geotecnici",
+        sp10Desc: "Audit indipendenti pre-consegna mirati a individuare criticità su progetti geotecnici, qualità delle mesh, parametri costitutivi, condizioni al contorno e credibilità della calibrazione per enti regolatori, ITRB e due diligence M&A.",
+        sp11Title: "Pipeline Automatizzate in Python da GIS a Modello Numerico",
+        sp11Desc: "Workflow Python riproducibili per il condizionamento LiDAR/DEM, controllo qualità di sondaggi e prove geotecniche di laboratorio, estrazione batch automatica da file HEC-RAS .hdf e FEFLOW ifm, con output GIS aperti (.gpkg, GeoTIFF, NAD83/UTM) compatibili con ArcGIS Pro e QGIS.",
+        vis1Caption: "Modellazione Numerica 2D/3D: FEM Idro-Meccanico Accoppiato, Flusso Idrico e Plume Termici 3D in FEFLOW, Idraulica 2D in HEC-RAS",
+        vis2Caption: "Geologia Mineraria e di Campagna: Validazione Sondaggi, Modellazione 3D di Giacimenti e Simulazioni Geostatistiche",
+        stackEyebrow: "Strumenti e Conformità",
+        stackTitle: "Stack Software Tecnico e Quadri Normativi",
+        stackIntro: "Piattaforme di modellazione numerica leader di settore, pipeline automatizzate Python/GIS e pieno allineamento agli standard ingegneristici nordamericani ed europei.",
+        st1Title: "Idrogeologia e Idraulica Superficiale",
+        st1Desc: "FEFLOW (flusso 3D non strutturato, trasporto di calore e soluti, API Python ifm), HEC-RAS 2D (Moto Vario, Rottura Diga, Flussi Non Newtoniani di Fango/Detriti), MODFLOW, BASEMENT.",
+        st2Title: "Geotecnica e Modellazione Numerica FEM / LEM",
+        st2Desc: "PLAXIS 2D/3D, Rocscience Suite (RS2, RS3, Slide2, Slide3), GeoStudio (SEEP/W, SIGMA/W, SLOPE/W), FLAC2D/3D, analisi probabilistiche Monte Carlo di stabilità e deformazione.",
+        st3Title: "GIS, Geostatistica e Automazione",
+        st3Desc: "Python (geopandas, rasterio, h5py, pandas, numpy, scipy, matplotlib, pyproj, GDAL, PEST/pyEMU), QGIS, formati aperti compatibili con ArcGIS Pro (.gpkg, GeoTIFF, Shapefile in NAD83/UTM), modellazione 3D di giacimenti, variografia, kriging e simulazione stocastica condizionata.",
+        st4Title: "Standard Nordamericani e Internazionali",
+        st4Desc: "Linee guida CDA Dam Safety, GISTM, NI 43-101, SEC S-K 1300, FEMA Risk MAP, Canada FHIMP, Eurocodice 7 / ÖNORM e NTC 2018 (attività nordamericane eseguite rigorosamente sotto supervisione P.Eng. / P.Geo. / P.E. / P.G. / QP del cliente).",
+        portraitRole: "Geologo · Ingegnere Geotecnico · Idrologo · Membro effettivo di Engineers Europe",
+        profileEyebrow: "Profilo e Qualifiche",
+        profileTitle: "Oltre 36 Anni di Rigore Tecnico Globale",
+        profileText: "Le sfide complesse del sottosuolo, dell'industria mineraria e dell'ingegneria idraulica richiedono molto più di modelli standard: esigono una profonda competenza geologica unita a una rigorosa verifica numerica. Forte di oltre 36 anni di esperienza internazionale in geotecnica, idrogeologia, idraulica superficiale, geotermia, geologia delle risorse e iter autorizzativi, offro perizie tecniche indipendenti, modelli numerici stabilizzati e documentazione pronta per gli enti competenti.",
+        credYears: "Anni di esperienza globale sul campo e in modellazione",
+        credAlbo: "Albo dei Geologi del Trentino-Alto Adige (Sez. A)",
+        credEngEur: "Membro effettivo di Engineers Europe",
+        contactEyebrow: "Contatto Diretto B2B",
+        contactTitle: "Discutiamo Ambito e Tempistiche del Progetto",
+        contactText: "Avete una scadenza ravvicinata, un modello numerico che non converge o un problema geotecnico o idrogeologico complesso? Contattatemi direttamente per un colloquio riservato e senza impegno su obiettivi, deliverable e disponibilità.",
+        b2bNotice: "Disponibile esclusivamente per contratti B2B a breve o medio termine—con consegna di file di modello nativi modificabili e bozze di relazioni tecniche pronte per la firma, senza costi fissi di personale o licenze software.",
+        contactBtn: "Invia un'Email",
+        contactReg1: "Geologo – Iscritto all’Albo dei Geologi del Trentino-Alto Adige Sezione A – n. 369",
+        contactReg2: "Membro effettivo di Engineers Europe n. 00037414",
+        officeCaTitle: "Sede Canada",
+        officeItTitle: "Sede Italia",
+        countryCa: "Canada",
+        countryIt: "Italia",
+        footerImprint: "Note Legali",
+        footerPrivacy: "Privacy",
+        imprintTitle: "Note Legali",
+        privacyTitle: "Informativa sulla Privacy (GDPR)"
+      },
+
+      fr: {
+        pageTitle: "Dr. J. Guido Demedici – Capacité Technique Senior en Géotechnique, Hydrogéologie et Modélisation Numérique",
+        utilityTag: "Capacité Technique Senior B2B · Amérique du Nord et Europe · Contrats à Court et Moyen Terme",
+        langPrompt: "Langue :",
+        brandSub: "Génie Géotechnique & Géosciences Appliquées",
+        navValue: "Proposition de Valeur",
+        navSpecs: "Spécialisations",
+        navStack: "Logiciels & Normes",
+        navProfile: "Profil",
+        navContact: "Contact",
+        navCta: "Demander un Renfort",
+        heroBadge: "36+ Ans d'Expérience Mondiale · Capacité Technique Senior B2B",
+        heroTitle: "Solutions Senior en Géotechnique, Hydrogéologie et Modélisation Numérique",
+        heroSub: "Capacité technique senior à la demande pour les cabinets d'ingénierie géotechnique complexe, d'hydrologie, d'environnement, de géophysique et d'exploitation minière face à des échéances serrées—livrée avec fichiers natifs modifiables et rapports prêts à sceller.",
+        heroCta: "Demander une Consultation B2B",
+        heroSecondary: "Découvrir les 11 Spécialisations",
+        mailSubject: "Demande de Capacité B2B – Géotechnique et Modélisation Numérique",
+        hm1Val: "36+ Ans",
+        hm1Lbl: "Jugement de terrain, conception et modélisation numérique en géotechnique, hydrologie, géophysique et mines",
+        hm2Val: "B2B Court / Moyen Terme",
+        hm2Lbl: "Capacité technique senior flexible pour firmes de conseil et chantiers complexes soumis à des délais stricts",
+        hm3Val: "Zéro Frais Fixes",
+        hm3Lbl: "Modèles natifs modifiables FEM, FEFLOW, HEC-RAS et scripts Python sans effectif permanent",
+        valEyebrow: "Proposition de Valeur Client",
+        valTitle: "Pourquoi les Firmes d'Ingénierie et Minières Font Appel à Moi",
+        execPropText: "Capacité technique senior à la demande pour les cabinets de conseil en génie géotechnique complexe, hydrologie, environnement, géophysique et mines ainsi que pour les chantiers difficiles soumis à des délais serrés. Je fournis des solutions géotechniques et hydrologiques complexes, des analyses géotechniques FEM 2D/3D, des modélisations hydrauliques 2D en régime transitoire d'inondation et de rupture de digues à résidus (HEC-RAS 2D), des modèles 3D d'écoulement souterrain et de transport de contaminants (FEFLOW), des simulations géostatistiques 3D de gisements, des prévisions hydrologiques de fermeture minière, des revues par les pairs indépendantes et des pipelines SIG-modèle automatisés en Python. Disponible exclusivement pour des contrats B2B à court ou moyen terme, avec livraison de fichiers de modèles natifs modifiables et d'ébauches de rapports techniques prêtes à être scellées, sans coûts fixes de personnel ni de licences logicielles.",
+        cvp1Title: "Capacité Senior Immédiate",
+        cvp1Desc: "Évitez des mois de recrutement. Mobilisez immédiatement une expertise senior en ingénierie et modélisation lorsque vos délais se compriment ou que des aléas de terrain surviennent.",
+        cvp2Title: "36+ Ans sur des Problèmes Complexes du Sous-Sol",
+        cvp2Desc: "Maîtrise approfondie de terrain et d'analyse pour sols difficiles, comportements hydro-mécaniques couplés et modèles numériques 2D/3D de haute complexité—offrant des solutions rigoureuses fondées sur la physique là où les méthodes classiques atteignent leurs limites.",
+        cvp3Title: "Modèles Natifs et Rapports Prêts à Sceller",
+        cvp3Desc: "Aucune boîte noire. Vous recevez des modèles natifs convergents et modifiables, des livrables SIG ouverts (.gpkg, GeoTIFF), des scripts Python reproductibles et des rapports techniques structurés.",
+        cvp4Title: "Zéro Effectif Fixe ni Surcoût de Licences",
+        cvp4Desc: "Transformez la modélisation numérique de pointe en dépense de projet prévisible—sans alourdir votre masse salariale permanente ni vos budgets de licences logicielles.",
+        specEyebrow: "11 Domaines d'Expertise",
+        specTitle: "Spécialisations Techniques Principales",
+        fltAll: "Toutes (11)",
+        fltGeotech: "Géotechnique & FEM",
+        fltWater: "Eau & Parcs à Résidus",
+        fltMining: "Mines & Géothermie",
+        fltReview: "Revues & Python/SIG",
+        tagGeotech: "Géotechnique & FEM",
+        tagRescue: "Dépannage Rapide",
+        tagTailings: "TSF / GISTM",
+        tagHydro: "Hydraulique · HEC-RAS 2D",
+        tagHydrogeo: "Hydrogéologie · FEFLOW",
+        tagMining: "Mines & Géostatistique",
+        tagClosure: "Fermeture Minière & DMA",
+        tagGeothermal: "Géothermie & THM",
+        tagReview: "Audit Indépendant",
+        tagPython: "Automatisation Python & SIG",
+        sp1Title: "Résolution de Problèmes Géotechniques Complexes et Non Routiniers (36+ Ans d'Expérience Mondiale)",
+        sp1Desc: "Solutions décisives fondées sur la physique pour les conditions de terrain difficiles où les méthodes classiques échouent—alliant 36 années de jugement de terrain et de conception à la modélisation avancée FEM 2D/3D, équilibre limite (LEM) et interaction sol-structure (SSI) pour excavations profondes, pentes instables, glissements de terrain, tunnels, massifs rocheux fracturés et fondations complexes. Livrés sous forme de modèles natifs modifiables et de rapports prêts pour revue P.Eng. / P.E.",
+        sp2Title: "Sauvetage de Modèles Numériques et Dépannage Géotechnique Rapide",
+        sp2Desc: "Stabilisation rapide de modèles FEM, FEFLOW et HEC-RAS non convergents, ainsi que solutions analytiques et numériques rapides face aux aléas de chantier, désordres d'excavation ou commentaires des organismes réglementaires.",
+        sp3Title: "Appui à la Conception Géotechnique Complexe et Rédaction Technique",
+        sp3Desc: "Ingénierie avancée FEM 2D/3D et équilibre limite (LEM) pour excavations profondes, fondations difficiles, ouvrages de soutènement, tunnels, glissements, talus rocheux fracturés et interaction sol-structure (SSI), avec rapports techniques prêts pour scellement.",
+        sp4Title: "FEM Hydro-Mécanique Couplé et Stabilité des Parcs à Résidus (TSF / GISTM)",
+        sp4Desc: "Analyses entièrement couplées pressions interstitielles–contraintes–déformations, études probabilistes de sensibilité Monte Carlo et évaluations de liquéfaction statique et sismique pour digues à résidus et fosses à ciel ouvert profondes.",
+        sp5Title: "Hydraulique 2D de Plaines Inondables et Rupture de Digues à Résidus (HEC-RAS 2D)",
+        sp5Desc: "Cartographie des zones inondables 2D en régime non permanent et simulations de rupture de digues à écoulements non newtoniens (boues/débris) conformes aux normes FEMA Risk MAP, Canada FHIMP et CDA/GISTM, avec maillages préparés sur LiDAR et couches SIG propres.",
+        sp6Title: "Modélisation Hydrogéologique 3D et Transport de Solutés (FEFLOW)",
+        sp6Desc: "Modélisation 3D non structurée des écoulements souterrains et du transport de contaminants pour l'exhaure minière, les infiltrations de résidus, les études de droits d'eau et les panaches de décontamination (dont PFAS), avec bilans de masse et diagnostics de calage.",
+        sp7Title: "Modélisation 3D de Gisements, Simulation Géostatistique et Synthèse de Données Minières",
+        sp7Desc: "Modélisation géologique et structurale 3D, validation de forages historiques, corrélation lithologique et simulations géostatistiques des teneurs (variographie, krigeage, simulation conditionnelle pour l'or, les pegmatites à lithium et les métaux de base) en appui aux QP NI 43-101 / S-K 1300.",
+        sp8Title: "Fermeture Minière, Restauration et Prévision des Infiltrations à Long Terme",
+        sp8Desc: "Simulations hydrologiques et hydrogéologiques multidécennales pour le remplissage des lacs de fosse, l'infiltration dans les recouvrements de stériles et les trajectoires de drainage minier acide (ARD/DMA) en appui aux permis de fermeture et à la libération des garanties financières.",
+        sp9Title: "Panaches Géothermiques et Analyse Thermo-Hydro-Mécanique Couplée (THM)",
+        sp9Desc: "Modélisation 3D couplée chaleur, fluide et mécanique pour réservoirs géothermiques, grands champs de sondes géothermiques, géothermie d'eaux de mine et stabilité liée au dégel du pergélisol nordique (Yukon, TNO, Alaska).",
+        sp10Title: "Revues par les Pairs Indépendantes de Modèles et de Projets Géotechniques",
+        sp10Desc: "Audits objectifs pré-soumission détectant les points critiques des conceptions géotechniques, de la qualité des maillages, des paramètres constitutifs, des conditions aux limites et de la crédibilité du calage pour les régulateurs, comités ITRB et vérifications diligentes M&A.",
+        sp11Title: "Pipelines Automatisés en Python du SIG au Modèle Numérique",
+        sp11Desc: "Flux de travail Python reproductibles pour le traitement LiDAR/MNT, le contrôle qualité des forages et essais géotechniques, l'extraction par lots HEC-RAS .hdf et FEFLOW ifm, et des livrables SIG ouverts (.gpkg, GeoTIFF, NAD83/UTM) compatibles ArcGIS Pro et QGIS.",
+        vis1Caption: "Modélisation Numérique 2D/3D : FEM Hydro-Mécanique Couplé, Écoulements & Panaches Thermiques 3D FEFLOW, Hydraulique Transitoire HEC-RAS 2D",
+        vis2Caption: "Géologie Minière & Expertise de Terrain : Validation de Forages, Modélisation 3D de Gisements et Simulations Géostatistiques",
+        stackEyebrow: "Outils & Conformité",
+        stackTitle: "Environnement Logiciel et Cadres Réglementaires",
+        stackIntro: "Plateformes de modélisation numérique de référence, pipelines Python/SIG automatisés et conformité complète aux normes nord-américaines et européennes.",
+        st1Title: "Hydrogéologie & Hydraulique de Surface",
+        st1Desc: "FEFLOW (écoulement 3D non structuré, transport thermique et de solutés, API Python ifm), HEC-RAS 2D (régime transitoire, rupture de digue, coulées non newtoniennes boue/débris), MODFLOW, BASEMENT.",
+        st2Title: "Géotechnique & Modélisation Numérique FEM / LEM",
+        st2Desc: "PLAXIS 2D/3D, Suite Rocscience (RS2, RS3, Slide2, Slide3), GeoStudio (SEEP/W, SIGMA/W, SLOPE/W), FLAC2D/3D, analyses probabilistes Monte Carlo de stabilité et de déformation.",
+        st3Title: "SIG, Géostatistique & Automatisation",
+        st3Desc: "Python (geopandas, rasterio, h5py, pandas, numpy, scipy, matplotlib, pyproj, GDAL, PEST/pyEMU), QGIS, formats ouverts compatibles ArcGIS Pro (.gpkg, GeoTIFF, Shapefiles en NAD83/UTM), modélisation 3D de gisements, variographie, krigeage et simulation stochastique conditionnelle.",
+        st4Title: "Normes Nord-Américaines & Internationales",
+        st4Desc: "Recommandations CDA (Sécurité des barrages), GISTM, NI 43-101, SEC S-K 1300, FEMA Risk MAP, Canada FHIMP, Eurocode 7 / ÖNORM et NTC 2018 (livrables nord-américains exécutés strictement sous supervision P.Eng. / P.Geo. / P.E. / P.G. / QP du client).",
+        portraitRole: "Géologue · Ingénieur Géotechnicien · Hydrologue · Membre titulaire d'Engineers Europe",
+        profileEyebrow: "Profil & Accréditations",
+        profileTitle: "Plus de 36 Ans de Rigueur Technique Internationale",
+        profileText: "Les défis complexes du sous-sol, du secteur minier et de l'ingénierie de l'eau exigent bien davantage que des modèles standard : ils requièrent un jugement géologique approfondi allié à une vérification numérique rigoureuse. Fort de plus de 36 ans d'expérience internationale en géotechnique, hydrogéologie, hydraulique de surface, géothermie, géologie des ressources et procédures réglementaires, je fournis des expertises indépendantes, des modèles stabilisés et une documentation prête pour les autorités.",
+        credYears: "Années d'expérience mondiale terrain et modélisation",
+        credAlbo: "Ordre des Géologues du Trentin-Haut-Adige (Sec. A)",
+        credEngEur: "Membre titulaire d'Engineers Europe",
+        contactEyebrow: "Contact Direct B2B",
+        contactTitle: "Discutons de Votre Projet et de Vos Échéances",
+        contactText: "Confronté à une échéance réglementaire serrée, à un modèle numérique qui ne converge pas ou à un problème géotechnique ou hydrogéologique complexe ? Contactez-moi directement pour un échange confidentiel et sans engagement sur le mandat, les livrables et la disponibilité.",
+        b2bNotice: "Disponible exclusivement pour des contrats B2B à court ou moyen terme—avec livraison de fichiers de modèles natifs modifiables et de rapports techniques prêts à sceller, sans coûts fixes de personnel ni de licences.",
+        contactBtn: "Envoyer un Courriel",
+        contactReg1: "Géologue – Inscrit à l'Ordre des Géologues du Trentin-Haut-Adige, Section A – n° 369",
+        contactReg2: "Membre titulaire d'Engineers Europe n° 00037414",
+        officeCaTitle: "Bureau Canada",
+        officeItTitle: "Bureau Italie",
+        countryCa: "Canada",
+        countryIt: "Italie",
+        footerImprint: "Mentions Légales",
+        footerPrivacy: "Confidentialité",
+        imprintTitle: "Mentions Légales",
+        privacyTitle: "Politique de Confidentialité (RGPD)"
+      },
+
+      de: {
+        pageTitle: "Dr. J. Guido Demedici – Senior-Fachkapazität für Geotechnik, Hydrogeologie & Numerische Modellierung",
+        utilityTag: "B2B Senior-Fachkapazität auf Abruf · Nordamerika & Europa · Kurz- & Mittelfristige Verträge",
+        langPrompt: "Sprache:",
+        brandSub: "Geotechnik & Angewandte Geowissenschaften",
+        navValue: "Kundennutzen",
+        navSpecs: "Spezialisierungen",
+        navStack: "Software & Normen",
+        navProfile: "Profil",
+        navContact: "Kontakt",
+        navCta: "Kapazität anfragen",
+        heroBadge: "36+ Jahre weltweite Erfahrung · B2B Senior-Fachkapazität",
+        heroTitle: "Senior-Lösungen in Geotechnik, Hydrogeologie & Numerischer Modellierung",
+        heroSub: "Abrufbare Senior-Fachkapazität für anspruchsvolle geotechnische, hydrologische, umwelttechnische, geophysikalische und bergbauliche Ingenieurbüros unter Zeitdruck – geliefert als editierbare native Modelldateien und prüffähige Berichtsentwürfe.",
+        heroCta: "B2B-Erstgespräch anfragen",
+        heroSecondary: "11 Spezialisierungen ansehen",
+        mailSubject: "B2B-Projektanfrage – Geotechnik & Numerische Modellierung",
+        hm1Val: "36+ Jahre",
+        hm1Lbl: "Weltweite Feld-, Planungs- und Modellierungserfahrung in Geotechnik, Hydrologie, Geophysik und Bergbau",
+        hm2Val: "B2B Kurz- & Mittelfristig",
+        hm2Lbl: "Flexible Senior-Fachkapazität für Ingenieurbüros und komplexe Baustellen bei engen Abgabefristen",
+        hm3Val: "Ohne Fixkosten",
+        hm3Lbl: "Editierbare native FEM-, FEFLOW-, HEC-RAS- & Python-Ergebnisse ohne permanentes Personal",
+        valEyebrow: "Executive & Client Value Proposition",
+        valTitle: "Warum Ingenieur- und Bergbaubüros mit mir zusammenarbeiten",
+        execPropText: "Abrufbare Senior-Fachkapazität für komplexe geotechnische, hydrologische, umwelttechnische, geophysikalische und bergbauliche Beratungsunternehmen sowie schwierige Baustellen unter knappen Terminvorgaben. Ich liefere komplexe geotechnische und hydrologische Lösungen, 2D/3D-Geotechnik-FEM, instationäre 2D-Hochwasser- und Tailings-Dammbruchhydraulik (HEC-RAS 2D), 3D-Grundwasser- und Stofftransportmodellierung (FEFLOW), geostatistische 3D-Lagerstättensimulationen, Langzeit-Wasserprognosen für Bergbauschließungen, unabhängige Peer-Reviews sowie Python-automatisierte GIS-zu-Modell-Pipelines. Ausschließlich für kurz- oder mittelfristige B2B-Verträge verfügbar – mit editierbaren nativen Modelldateien und prüffähigen technischen Berichtsentwürfen ohne fixe Personal- oder Softwarelizenzkosten.",
+        cvp1Title: "Sofortige Senior-Kapazität",
+        cvp1Desc: "Umgehen Sie monatelange Personalsuche. Aktivieren Sie sofort erfahrene Ingenieur- und Modellierungskompetenz, wenn Projektzeitpläne eng werden oder unerwartete Baugrundprobleme auftreten.",
+        cvp2Title: "36+ Jahre Lösung komplexer Untergrundprobleme",
+        cvp2Desc: "Tiefgehende Feld- und Analysekompetenz bei schwierigen Baugrundverhältnissen, gekoppelten hydro-mechanischen Prozessen und hochkomplexen 2D/3D-Numerikmodellen – für physikalisch belastbare Lösungen jenseits von Standardmethoden.",
+        cvp3Title: "Editierbare native Modelle & Berichte",
+        cvp3Desc: "Keine Blackbox-PDFs. Sie erhalten sauber konvergierende native Modelldateien, offene GIS-Pakete (.gpkg, GeoTIFF), reproduzierbare Python-Skripte und prüffähige Berichtsentwürfe.",
+        cvp4Title: "Keine Personal- oder Lizenz-Fixkosten",
+        cvp4Desc: "Verwandeln Sie hochspezialisierte numerische Modellierung in kalkulierbare Projektkosten – ohne dauerhaften Personalaufbau und ohne zusätzliche Software-Lizenzkosten.",
+        specEyebrow: "11 Kernkompetenzen",
+        specTitle: "Technische Spezialisierungen",
+        fltAll: "Alle (11)",
+        fltGeotech: "Geotechnik & FEM",
+        fltWater: "Wasser & Tailings",
+        fltMining: "Bergbau & Geothermie",
+        fltReview: "Peer-Review & Python/GIS",
+        tagGeotech: "Geotechnik & FEM",
+        tagRescue: "Schnelle Krisenlösung",
+        tagTailings: "TSF / GISTM",
+        tagHydro: "Hydraulik · HEC-RAS 2D",
+        tagHydrogeo: "Hydrogeologie · FEFLOW",
+        tagMining: "Bergbau & Geostatistik",
+        tagClosure: "Bergbauschließung & ARD",
+        tagGeothermal: "Geothermie & THM",
+        tagReview: "Unabhängige Prüfung",
+        tagPython: "Python & GIS-Automatisierung",
+        sp1Title: "Komplexe & nicht-routinemäßige Geotechnik-Problemlösung (36+ Jahre weltweite Erfahrung)",
+        sp1Desc: "Zielgerichtete, physikalisch fundierte Lösungen für schwierige Untergrundverhältnisse, bei denen Lehrbuchmethoden oder unerfahrene Bearbeiter scheitern – 36 Jahre globale Feld- und Planungserfahrung kombiniert mit 2D/3D-FEM, Grenzgleichgewichtsmethoden (LEM) und Boden-Bauwerk-Interaktion (SSI) für tiefe Baugruben, instabile Hänge, Rutschungen, Tunnel, geklüfteten Fels und komplexe Gründungen. Geliefert als editierbare native Modelle und prüffähige Berichtsentwürfe für Ihr P.Eng.- / P.E.-Review.",
+        sp2Title: "Rettung numerischer Modelle & schnelle geotechnische Krisenlösung",
+        sp2Desc: "Rasche Stabilisierung nicht konvergierender FEM-, FEFLOW- und HEC-RAS-Modelle sowie schnelle analytische und numerische Lösungen bei unerwarteten Baugrundverhältnissen, Baugrubenverformungen oder Behördenauflagen.",
+        sp3Title: "Komplexe geotechnische Bemessung & technische Berichtsentwürfe",
+        sp3Desc: "Anspruchsvolle 2D/3D-FEM- und LEM-Berechnungen für tiefe Baugruben, schwierige Gründungen, Stützbauwerke, Tunnel, Hangrutschungen, geklüftete Felsböschungen und Boden-Bauwerk-Interaktion (SSI) inklusive abnahmefähiger Berichtsentwürfe.",
+        sp4Title: "Gekoppelte hydro-mechanische FEM & Stabilität von Absetzbecken (TSF / GISTM)",
+        sp4Desc: "Vollständig gekoppelte Porenwasserdruck- und Spannungs-Verformungs-Analysen, probabilistische Monte-Carlo-Sensitivitätsstudien sowie statische und seismische Verflüssigungsprüfungen für Tailings-Dämme und tiefe Tagebauböschungen.",
+        sp5Title: "2D-Hochwasser- & Tailings-Dammbruchhydraulik (HEC-RAS 2D)",
+        sp5Desc: "Instationäre 2D-Überflutungskartierungen und nicht-newtonsche Schlamm-/Murgang-Dammbruchsimulationen gemäß FEMA Risk MAP, Canada FHIMP und CDA/GISTM-Standards mit sauber aufbereiteten LiDAR-Netzen und GIS-Layern.",
+        sp6Title: "3D-Hydrogeologie & Stofftransportmodellierung (FEFLOW)",
+        sp6Desc: "Unstrukturierte 3D-Grundwasserströmungs- und Schadstofftransportmodelle für Tagebauentwässerung, Tailings-Sickerwasser, Wasserrechtsstudien und Sanierungsfahnen (inkl. PFAS) mit Massenbilanz- und Kalibrierungsdiagnostik.",
+        sp7Title: "3D-Lagerstättenmodellierung, geostatistische Simulation & Bergbau-Datensynthese",
+        sp7Desc: "Geologisch-strukturelle 3D-Modellierung, Validierung historischer Bohrdaten, lithologische Korrelation und geostatistische Gehaltssimulationen (Variografie, Kriging, bedingte Simulation für Gold, Lithium-Pegmatite und Basismetalle) zur Unterstützung von NI 43-101 / S-K 1300 QPs.",
+        sp8Title: "Bergbauschließung, Rekultivierung & Langzeit-Sickerwasserprognosen",
+        sp8Desc: "Mehrjahrzehntige hydrologische und hydrogeologische Simulationen für Tagebausee-Füllung, Abdeckschicht-Infiltration bei Abraumhalden und langfristige Sickerpfade saurer Grubenwässer (ARD) für Schließungsgenehmigungen und Sicherheitsleistungen.",
+        sp9Title: "Thermische Fahnen & gekoppelte thermo-hydro-mechanische Analysen (THM)",
+        sp9Desc: "Gekoppelte 3D-Wärme-, Fluid- und Mechanikmodellierung für Geothermiereservoire, große Erdwärmesondenfelder, Grubenwasser-Geothermie sowie Permafrost-Tausetzungsstabilität im Norden (Yukon, NWT, Alaska).",
+        sp10Title: "Unabhängige Modell- & Geotechnik-Peer-Reviews",
+        sp10Desc: "Objektive Red-Flag-Prüfungen vor Einreichung zu geotechnischer Bemessung, Netzqualität, Stoffgesetzparametern, Randbedingungen und Kalibrierungsgüte für Behörden, ITRBs und M&A-Due-Diligence.",
+        sp11Title: "Python-automatisierte GIS-zu-Modell-Pipelines",
+        sp11Desc: "Reproduzierbare Python-Workflows für LiDAR/DGM-Aufbereitung, Bohr- und Labor-Qualitätskontrolle, automatisierte Batch-Auswertung von HEC-RAS .hdf und FEFLOW ifm sowie offene GIS-Formate (.gpkg, GeoTIFF, NAD83/UTM) für ArcGIS Pro und QGIS.",
+        vis1Caption: "Numerische 2D/3D-Modellierung: Gekoppelte hydro-mechanische FEM, 3D-FEFLOW Grundwasser- & Wärmefahnen sowie instationäre HEC-RAS 2D-Hydraulik",
+        vis2Caption: "Bergbau-, Explorations- & Feldgeologie: Bohrdaten-Validierung, 3D-Lagerstättenmodellierung und geostatistische Simulation",
+        stackEyebrow: "Werkzeuge & Regelwerke",
+        stackTitle: "Technischer Software-Stack & Regulatorische Standards",
+        stackIntro: "Branchenführende numerische Modellierungsplattformen, automatisierte Python/GIS-Workflows und volle Konformität mit nordamerikanischen und europäischen Normen.",
+        st1Title: "Hydrogeologie & Oberflächenhydraulik",
+        st1Desc: "FEFLOW (unstrukturierte 3D-Strömung, Wärme- & Stofftransport, Python ifm API), HEC-RAS 2D (instationäre Strömung, Dammbruch, nicht-newtonsche Schlamm-/Murgangströme), MODFLOW, BASEMENT.",
+        st2Title: "Geotechnik & Numerische FEM / LEM",
+        st2Desc: "PLAXIS 2D/3D, Rocscience Suite (RS2, RS3, Slide2, Slide3), GeoStudio (SEEP/W, SIGMA/W, SLOPE/W), FLAC2D/3D, probabilistische Monte-Carlo-Böschungs- und Verformungsanalysen.",
+        st3Title: "GIS, Geostatistik & Automatisierung",
+        st3Desc: "Python (geopandas, rasterio, h5py, pandas, numpy, scipy, matplotlib, pyproj, GDAL, PEST/pyEMU), QGIS, ArcGIS-Pro-kompatible offene Formate (.gpkg, GeoTIFF, Shapefiles in NAD83/UTM), 3D-Lagerstättenmodellierung, Variografie, Kriging und stochastische bedingte Simulation.",
+        st4Title: "Nordamerikanische & Internationale Standards",
+        st4Desc: "CDA Dam Safety Guidelines, GISTM, NI 43-101, SEC S-K 1300, FEMA Risk MAP, Canada FHIMP, Eurocode 7 / ÖNORM und NTC 2018 (nordamerikanische Leistungen strikt unter Aufsicht kundenseitiger P.Eng. / P.Geo. / P.E. / P.G. / QP).",
+        portraitRole: "Geologe · Geotechnik-Ingenieur · Hydrologe · Ordentliches Mitglied von Engineers Europe",
+        profileEyebrow: "Profil & Qualifikationen",
+        profileTitle: "Über 36 Jahre weltweite fachliche Präzision",
+        profileText: "Anspruchsvolle Untergrund-, Bergbau- und Wasserbauprojekte verlangen weit mehr als Standardvorlagen – sie erfordern tiefes geologisches Urteilsvermögen in Verbindung mit rigoroser numerischer Verifikation. Mit über 36 Jahren internationaler Berufserfahrung in Geotechnik, Hydrogeologie, Oberflächenhydraulik, Geothermie, Rohstoffgeologie und Behördenverfahren liefere ich unabhängige Gutachten, stabilisierte Berechnungsmodelle und einreichfähige Projektunterlagen weltweit.",
+        credYears: "Jahre globale Feld- & Modellierungserfahrung",
+        credAlbo: "Albo dei Geologi Trentino-Alto Adige (Sez. A)",
+        credEngEur: "Ordentliches Mitglied von Engineers Europe",
+        contactEyebrow: "Direkter B2B-Kontakt",
+        contactTitle: "Projektumfang & Zeitplan besprechen",
+        contactText: "Stehen Sie vor einer knappen Einreichfrist, einem nicht konvergierenden numerischen Modell oder einer komplexen geotechnischen bzw. hydrogeologischen Fragestellung? Kontaktieren Sie mich direkt für ein vertrauliches, unverbindliches Erstgespräch zu Umfang, Ergebnissen und Verfügbarkeit.",
+        b2bNotice: "Ausschließlich für kurz- oder mittelfristige B2B-Verträge verfügbar – mit editierbaren nativen Modelldateien und prüffähigen technischen Berichtsentwürfen ohne fixe Personal- oder Softwarelizenzkosten.",
+        contactBtn: "E-Mail schreiben",
+        contactReg1: "Geologe – Eingetragen im Albo dei Geologi del Trentino-Alto Adige, Sektion A – Nr. 369",
+        contactReg2: "Ordentliches Mitglied von Engineers Europe Nr. 00037414",
+        officeCaTitle: "Büro Kanada",
+        officeItTitle: "Büro Italien",
+        countryCa: "Kanada",
+        countryIt: "Italien",
+        footerImprint: "Impressum",
+        footerPrivacy: "Datenschutz",
+        imprintTitle: "Impressum",
+        privacyTitle: "Datenschutzerklärung (DSGVO)"
+      }
+    };
+
+    function getLegalHtml(lang) {
+      const phoneCaHref = PHONE_CA.replace(/\s+/g, "");
+      const phoneItHref = PHONE_IT.replace(/\s+/g, "");
+      const pivaLine = PARTITA_IVA ? `<br>P.IVA: ${PARTITA_IVA}` : "";
+
+      const imprint = {
+        en: `
+          <p><strong>Dr. J. Guido Demedici</strong><br>
+          Geologist – Registered with the Order of Geologists of Trentino-Alto Adige, Section A – n. 369<br>
+          Full member of Engineers Europe n. 00037414</p>
+          <p><strong>Canada Office:</strong><br>
+          999 Canada Place, Suite 404<br>
+          Vancouver, BC, V6C3E2, Canada<br>
+          Tel: <a href="tel:${phoneCaHref}">${PHONE_CA}</a></p>
+          <p><strong>Italy Office:</strong><br>
+          Piazza Fiera 1<br>
+          39100 Bolzano (BZ), Italy<br>
+          Tel: <a href="tel:${phoneItHref}">${PHONE_IT}</a>${pivaLine}</p>
+          <p>Email: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a><br>
+          PEC: <a href="mailto:dr.demedici@pec.it">dr.demedici@pec.it</a></p>
+        `,
+        it: `
+          <p><strong>Dr. J. Guido Demedici</strong><br>
+          Geologo – Iscritto all’Albo dei Geologi del Trentino-Alto Adige Sezione A – n. 369<br>
+          Membro effettivo di Engineers Europe n. 00037414</p>
+          <p><strong>Sede Canada:</strong><br>
+          999 Canada Place, Suite 404<br>
+          Vancouver, BC, V6C3E2, Canada<br>
+          Tel: <a href="tel:${phoneCaHref}">${PHONE_CA}</a></p>
+          <p><strong>Sede Italia:</strong><br>
+          Piazza Fiera 1<br>
+          39100 Bolzano (BZ), Italia<br>
+          Tel: <a href="tel:${phoneItHref}">${PHONE_IT}</a>${pivaLine}</p>
+          <p>E-mail: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a><br>
+          PEC: <a href="mailto:dr.demedici@pec.it">dr.demedici@pec.it</a></p>
+        `,
+        fr: `
+          <p><strong>Dr. J. Guido Demedici</strong><br>
+          Géologue – Inscrit à l'Ordre des Géologues du Trentin-Haut-Adige, Section A – n° 369<br>
+          Membre titulaire d'Engineers Europe n° 00037414</p>
+          <p><strong>Bureau Canada :</strong><br>
+          999 Canada Place, Suite 404<br>
+          Vancouver, BC, V6C3E2, Canada<br>
+          Tél : <a href="tel:${phoneCaHref}">${PHONE_CA}</a></p>
+          <p><strong>Bureau Italie :</strong><br>
+          Piazza Fiera 1<br>
+          39100 Bolzano (BZ), Italie<br>
+          Tél : <a href="tel:${phoneItHref}">${PHONE_IT}</a>${pivaLine}</p>
+          <p>Courriel : <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a><br>
+          PEC : <a href="mailto:dr.demedici@pec.it">dr.demedici@pec.it</a></p>
+        `,
+        de: `
+          <p><strong>Dr. J. Guido Demedici</strong><br>
+          Geologe – Eingetragen im Albo dei Geologi del Trentino-Alto Adige, Sektion A – Nr. 369<br>
+          Ordentliches Mitglied von Engineers Europe Nr. 00037414</p>
+          <p><strong>Büro Kanada:</strong><br>
+          999 Canada Place, Suite 404<br>
+          Vancouver, BC, V6C3E2, Kanada<br>
+          Tel: <a href="tel:${phoneCaHref}">${PHONE_CA}</a></p>
+          <p><strong>Büro Italien:</strong><br>
+          Piazza Fiera 1<br>
+          39100 Bolzano (BZ), Italien<br>
+          Tel: <a href="tel:${phoneItHref}">${PHONE_IT}</a>${pivaLine}</p>
+          <p>E-Mail: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a><br>
+          PEC: <a href="mailto:dr.demedici@pec.it">dr.demedici@pec.it</a></p>
+        `
+      };
+
+      const privacy = {
+        en: `
+          <h3>1. Data Controller</h3>
+          <p>Dr. J. Guido Demedici, Piazza Fiera 1, 39100 Bolzano (BZ), Italy &amp; 999 Canada Place, Suite 404, Vancouver, BC, V6C3E2, Canada. Tel (CA): <a href="tel:${phoneCaHref}">${PHONE_CA}</a> | Tel (IT): <a href="tel:${phoneItHref}">${PHONE_IT}</a> | Email: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a> | PEC: dr.demedici@pec.it</p>
+          <h3>2. Hosting (GitHub Pages) &amp; Security / CDN (Cloudflare)</h3>
+          <p>This website is hosted as a static site via GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA / GitHub B.V., Netherlands) and routed through the content delivery network and security firewall of Cloudflare (Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA). For technical and security reasons, connection data (in particular IP address, date and time of access, browser type, operating system, and IP geolocation for access control) is processed automatically (Art. 6(1)(f) GDPR). Please see the privacy policies of <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a> and <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare</a> for details.</p>
+          <h3>3. No Analytics Cookies &amp; No Tracking</h3>
+          <p>This website does not use analytics, advertising, or tracking tools, third-party fonts, or social media plugins. Language selection is processed locally in your browser only.</p>
+          <h3>4. Contact by Email or Telephone</h3>
+          <p>If you contact me via email or telephone, the information you provide is processed solely to handle your inquiry and any follow-up questions (Art. 6(1)(b) and (f) GDPR) and will not be shared with third parties without your explicit consent.</p>
+          <h3>5. Your Rights</h3>
+          <p>Under Articles 15–21 of the GDPR, you have the right to access, rectify, erase, restrict processing, receive data portability, and object to processing of your personal data, as well as the right to lodge a complaint with the competent data protection supervisory authority.</p>
+        `,
+        it: `
+          <h3>1. Titolare del trattamento</h3>
+          <p>Dr. J. Guido Demedici, Piazza Fiera 1, 39100 Bolzano (BZ), Italia &amp; 999 Canada Place, Suite 404, Vancouver, BC, V6C3E2, Canada. Tel (CA): <a href="tel:${phoneCaHref}">${PHONE_CA}</a> | Tel (IT): <a href="tel:${phoneItHref}">${PHONE_IT}</a> | E-mail: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a> | PEC: dr.demedici@pec.it</p>
+          <h3>2. Hosting (GitHub Pages) e Sicurezza / CDN (Cloudflare)</h3>
+          <p>Il presente sito è ospitato come sito web statico tramite GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA / GitHub B.V., Paesi Bassi) e distribuito tramite la rete CDN e il firewall di sicurezza di Cloudflare (Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA). Per motivi tecnici e di sicurezza, durante la visita vengono trattati automaticamente dati di connessione (in particolare indirizzo IP, data e ora, tipo di browser, sistema operativo e localizzazione geografica dell'IP per il controllo degli accessi) ai sensi dell'art. 6 par. 1 lett. f GDPR. Maggiori informazioni nelle informative sulla privacy di <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a> e <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare</a>.</p>
+          <h3>3. Nessun cookie di profilazione e nessun tracciamento</h3>
+          <p>Questo sito non utilizza strumenti di analisi, profilazione o tracciamento, né carica font esterni o plugin di social media. La selezione della lingua viene gestita esclusivamente in locale nel browser.</p>
+          <h3>4. Contatto via e-mail o telefono</h3>
+          <p>In caso di contatto via e-mail o telefono, i dati forniti vengono trattati esclusivamente per gestire la richiesta ed eventuali comunicazioni successive (art. 6 par. 1 lett. b e f GDPR) e non vengono ceduti a terzi senza consenso esplicito.</p>
+          <h3>5. Diritti dell'interessato</h3>
+          <p>Ai sensi degli artt. 15–21 del GDPR, l'interessato ha diritto di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione, nonché il diritto di proporre reclamo al Garante per la protezione dei dati personali.</p>
+        `,
+        fr: `
+          <h3>1. Responsable du traitement</h3>
+          <p>Dr. J. Guido Demedici, Piazza Fiera 1, 39100 Bolzano (BZ), Italie &amp; 999 Canada Place, Suite 404, Vancouver, BC, V6C3E2, Canada. Tél (CA) : <a href="tel:${phoneCaHref}">${PHONE_CA}</a> | Tél (IT) : <a href="tel:${phoneItHref}">${PHONE_IT}</a> | Courriel : <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a> | PEC : dr.demedici@pec.it</p>
+          <h3>2. Hébergement (GitHub Pages) &amp; Sécurité / CDN (Cloudflare)</h3>
+          <p>Ce site est hébergé en tant que site statique via GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis / GitHub B.V., Pays-Bas) et acheminé via le réseau CDN et le pare-feu de sécurité de Cloudflare (Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis). Pour des raisons techniques et de sécurité, des données de connexion (notamment l'adresse IP, la date et l'heure d'accès, le type de navigateur, le système d'exploitation et la géolocalisation IP pour le contrôle d'accès) sont traitées automatiquement (art. 6 par. 1 let. f RGPD). Voir les politiques de confidentialité de <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a> et <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare</a>.</p>
+          <h3>3. Aucun cookie analytique ni suivi</h3>
+          <p>Ce site n'utilise aucun outil d'analyse, de publicité ou de suivi, ni polices externes ou plugins de réseaux sociaux. Le choix de langue est traité uniquement localement dans votre navigateur.</p>
+          <h3>4. Prise de contact par courriel ou téléphone</h3>
+          <p>Si vous prenez contact par courriel ou par téléphone, les informations transmises sont traitées exclusivement afin de répondre à votre demande et aux échanges ultérieurs (art. 6 par. 1 let. b et f RGPD) et ne sont jamais transmises à des tiers sans votre accord explicite.</p>
+          <h3>5. Vos droits</h3>
+          <p>Conformément aux articles 15 à 21 du RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, de portabilité et d'opposition, ainsi que du droit d'introduire une réclamation auprès de l'autorité de contrôle compétente.</p>
+        `,
+        de: `
+          <h3>1. Verantwortlicher</h3>
+          <p>Dr. J. Guido Demedici, Piazza Fiera 1, 39100 Bolzano (BZ), Italien &amp; 999 Canada Place, Suite 404, Vancouver, BC, V6C3E2, Kanada. Tel (CA): <a href="tel:${phoneCaHref}">${PHONE_CA}</a> | Tel (IT): <a href="tel:${phoneItHref}">${PHONE_IT}</a> | E-Mail: <a href="mailto:${EMAIL_ADDRESS}">${EMAIL_ADDRESS}</a> | PEC: dr.demedici@pec.it</p>
+          <h3>2. Hosting (GitHub Pages) &amp; Sicherheit / CDN (Cloudflare)</h3>
+          <p>Diese Website wird als rein statische Website über GitHub Pages (GitHub, Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA / GitHub B.V., Niederlande) bereitgestellt und zur Absicherung sowie schnellen Auslieferung über das Content Delivery Network und die Sicherheits-Firewall von Cloudflare (Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, USA / Cloudflare Germany GmbH) geleitet. Beim Aufruf werden aus technischen und sicherheitsrelevanten Gründen automatisch Verbindungsdaten (insbesondere IP-Adresse, Zeitpunkt des Zugriffs, Browsertyp, Betriebssystem sowie geografische Zuordnung der IP-Adresse zur Zugriffskontrolle) verarbeitet (Art. 6 Abs. 1 lit. f DSGVO). Weitere Informationen finden Sie in den Datenschutzerklärungen von <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a> und <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare</a>.</p>
+          <h3>3. Keine Marketing-Cookies &amp; kein Tracking</h3>
+          <p>Diese Website setzt keine Analyse-, Werbe- oder Tracking-Tools ein und lädt keine externen Schriftarten oder Social-Media-Plugins. Die gewählte Spracheinstellung wird ausschließlich lokal im Browser verarbeitet.</p>
+          <h3>4. Kontaktaufnahme per E-Mail oder Telefon</h3>
+          <p>Wenn Sie per E-Mail oder telefonisch Kontakt aufnehmen, werden die von Ihnen übermittelten Daten ausschließlich zur Bearbeitung Ihrer Anfrage sowie für eventuelle Anschlussfragen verarbeitet (Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO) und ohne Ihre ausdrückliche Einwilligung nicht an Dritte weitergegeben.</p>
+          <h3>5. Ihre Rechte</h3>
+          <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie ein Beschwerderecht bei der zuständigen Datenschutzaufsichtsbehörde (in Italien: Garante per la protezione dei dati personali).</p>
+        `
+      };
+
+      return { imprint: imprint[lang], privacy: privacy[lang] };
+    }
+
+    function setLanguage(lang) {
+      if (!translations[lang]) lang = "en";
+      const dict = translations[lang];
+
+      document.documentElement.lang = lang;
+      document.title = dict.pageTitle;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      const mailHref = `mailto:${EMAIL_ADDRESS}?subject=${encodeURIComponent(dict.mailSubject)}`;
+      document.querySelectorAll(".mailto-cta").forEach((a) => {
+        a.setAttribute("href", mailHref);
+      });
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+      });
+
+      const legal = getLegalHtml(lang);
+      document.getElementById("imprint-content").innerHTML = legal.imprint;
+      document.getElementById("privacy-content").innerHTML = legal.privacy;
+    }
+
+    // Language switcher events
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => setLanguage(btn.getAttribute("data-lang")));
+    });
+
+    // Specialization category filter
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const filter = btn.getAttribute("data-filter");
+        document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        document.querySelectorAll(".spec-card").forEach((card) => {
+          const cats = (card.getAttribute("data-cat") || "").split(" ");
+          const match = filter === "all" || cats.includes(filter);
+          card.classList.toggle("hidden", !match);
+        });
+      });
+    });
+
+    // Modals (Imprint & Privacy Policy)
+    function openModal(id) {
+      document.getElementById(id).classList.add("open");
+    }
+    function closeAllModals() {
+      document.querySelectorAll(".modal-backdrop.open").forEach((m) => m.classList.remove("open"));
+    }
+
+    document.getElementById("open-imprint").addEventListener("click", () => openModal("modal-imprint"));
+    document.getElementById("open-privacy").addEventListener("click", () => openModal("modal-privacy"));
+
+    document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+      btn.addEventListener("click", closeAllModals);
+    });
+    document.querySelectorAll(".modal-backdrop").forEach((backdrop) => {
+      backdrop.addEventListener("click", (e) => {
+        if (e.target === backdrop) closeAllModals();
+      });
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeAllModals();
+    });
+
+    // Initial language: English default (supports ?lang=en / ?lang=it / ?lang=fr / ?lang=de)
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    setLanguage(urlLang && translations[urlLang] ? urlLang : "en");
+  </script>
+</body>
+</html>
